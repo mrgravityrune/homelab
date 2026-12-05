@@ -1,0 +1,15 @@
+# Secrets, captures, and firmware dumps. Notes in this repo are Markdown.
+.env
+*.cred
+*.key
+*.pem
+*.ovpn
+*.conf
+*.log
+*.pcap
+*.cap
+*.bin
+*.rom
+*.fd
+authorized_keys
+id_*

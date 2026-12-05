@@ -9,7 +9,7 @@
    sudo flashrom -p ch341a_spi -c "W25Q128.V" -r dump2.bin
    sudo flashrom -p ch341a_spi -c "W25Q128.V" -r dump3.bin
    ```
-4. Compared hashes; all three matched (`918a8d99a6daff6a36c184bd0478ceb1d5b73fe49cb44f58f3bfb97518fc9a0c`):
+4. Compared hashes; all three matched. The hash stays with the private dumps and is not published here.
    ```
    sha256sum dump1.bin dump2.bin dump3.bin
    ```
