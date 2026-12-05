@@ -1,9 +1,11 @@
 # ThinkPad T470 Supervisor Password (SVP) Removal
 
-A hands-on BIOS firmware project: removing a BIOS supervisor password from a legitimately-owned Lenovo ThinkPad T470 by externally reading, patching, and reflashing its SPI flash chip with a CH341A programmer.
+A hands-on BIOS firmware project: removing a BIOS supervisor password from a Lenovo ThinkPad T470 I bought used, by reading the SPI flash with a CH341A programmer, patching a copy, and writing it back.
 
 ## Why
-_Fill in: why you did this (bought the laptop secondhand with an SVP set, learning firmware/security, etc.)._
+I bought this ThinkPad T470 used on eBay. It arrived factory-reset to Windows 10 Pro with a BIOS supervisor password set by a previous owner. I wanted to change firmware settings on a laptop I use, and a password I do not know gets in the way of that.
+
+TODO(Marlo): rewrite this Why in your own words. On Nov 7 your working list did not mention firmware at all. Say if this folder should stay in the public repo.
 
 ## The Journey (read in order)
 1. [CH341A Programmer Mod](01-ch341a-mod.md)
@@ -17,7 +19,7 @@ _Fill in: why you did this (bought the laptop secondhand with an SVP set, learni
 - ThinkPad T470 (Kaby Lake), Winbond W25Q128.V 16MB SPI flash
 - CH341A SPI programmer + SOIC-8 clip (3.3V-modded)
 - flashrom, Lenovo BIOS Auto-Patcher
-- _Fill in: your host OS / machine_
+- Host machine: `control`, my Fedora workstation, flashrom 1.6.0
 
 ## Disclaimer
-_Fill in: this was done on hardware you own; note the safety/legal framing in your own words._
+This was a laptop I bought. Someone with physical access to the chip can work around a firmware password. That is the limit of this project. Full-disk encryption is what protects the data if the machine is lost. I am not describing how to unlock a machine that is not yours.
