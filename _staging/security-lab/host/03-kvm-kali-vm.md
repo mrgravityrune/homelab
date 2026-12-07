@@ -15,7 +15,7 @@ The VM uses NAT. It is not an isolated lab. A network with no path to my house i
 - [ ] The USB Wi-Fi adapter is visible inside the guest
 - [ ] You have only used it on your own network
 
-TODO(Marlo): confirm the NAT network started and the VM boots. Add a screenshot of virt-manager with no addresses visible.
+TODO(Marlo): record the libvirt default network state (`virsh net-list` or `virsh net-info default`) and whether the Kali VM is running. Do not include addresses.
 
 ## Install
 
@@ -45,13 +45,13 @@ State this plainly: NAT means the VM can reach the internet. It is not isolated 
 
 ## USB Wi-Fi adapter
 
-A USB Wi-Fi adapter is passed into the VM: Linksys WUSB600N v1, Ralink RT2870. Linux supports monitor mode on that chipset. I check with `iw list` rather than assuming the mode is available.
+A USB Wi-Fi adapter is passed into the VM: Linksys WUSB600N v1, Ralink RT2870. Linux supports monitor mode on that chipset. I have not recorded whether the adapter is present in the guest.
 
 In virt-manager: Add Hardware, then USB Host Device.
 
 The rule for that adapter is the same as the rest of this repo. I only touch my own network.
 
-TODO(Marlo): confirm the adapter shows up in the guest, and whether `iw list` shows monitor mode. Do not include a MAC address.
+TODO(Marlo): run `iw dev` in the guest and record whether the USB Wi-Fi adapter appears. Do not include a MAC address.
 
 ## Snapshots
 

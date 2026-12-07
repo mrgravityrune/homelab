@@ -23,4 +23,4 @@ Security+ study has started in a small way (practice questions and acronym flash
 ## Related
 
 - [Wazuh feasibility](11-wazuh-feasibility.md)
-- Staged study plan: [`../_staging/security-lab/study-plan/README.md`](../_staging/security-lab/study-plan/README.md)
+- Study plan: [`../_staging/security-lab/study-plan/README.md`](../_staging/security-lab/study-plan/README.md)

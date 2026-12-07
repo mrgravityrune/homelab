@@ -27,7 +27,7 @@ sudo virsh net-autostart default
 
 If that still fails, set `firewall_backend = "nftables"` in `/etc/libvirt/network.conf`.
 
-TODO(Marlo): say whether `virsh net-start default` succeeded after this. I am not marking the incident closed.
+The end result is not confirmed. This incident stays open. The open check is on the [Kali VM page](../host/03-kvm-kali-vm.md).
 
 ## Lesson
 

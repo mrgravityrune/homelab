@@ -10,16 +10,12 @@
 - [ ] AdGuard is what clients use for DNS
 - [ ] Compose ports that should be LAN-only are bound to `<MEDIA_SERVER_IP>` or `127.0.0.1`
 - [ ] `.env` is not in git
-- [ ] Router port-forward list is empty (not checked yet)
-- [ ] ufw default-deny is applied (this box should stay empty until you do it)
-
-TODO(Marlo): confirm in the router UI that there are no port forwards. I have not marked that check done.
-
-TODO(Marlo): paste `ss -tlnp` from `jackal`.
+- [ ] Router port-forward list is empty (not checked)
+- [ ] ufw default-deny is applied (planned, not done)
 
 ## In place
 
-- Lab services are not supposed to depend on a router port forward. Verification was advised. See the TODO above. Turning UPnP off on the router was advice. **Status for the router items: Planned / not confirmed.**
+- Lab services are designed not to use a router port forward. I have not checked the router UI. Turning UPnP off on the router was advice only, so that change is **Planned**.
 - SSH to `jackal` is key-only. fail2ban is running.
 - Remote access uses Tailscale. See [remote access](03-remote-access-tailscale.md).
 - Plex remote access is off.
@@ -59,7 +55,7 @@ Also planned, not done:
 
 - OPNsense at the edge. See the [roadmap](10-roadmap.md).
 - Tailscale ACLs, so a signed-in device is not automatically a path to the whole LAN.
-- UPnP off on the router, after I confirm the current setting.
+- UPnP off on the router. **Planned.** This was advice only.
 - Move any leftover plain-text secret into `.env`.
 
 ## Related

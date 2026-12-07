@@ -1,6 +1,6 @@
 # Troubleshooting
 
-Each incident is symptom, diagnosis, root cause, fix, and lesson. Where my notes do not show a step, the file says TODO instead of inventing one.
+Each incident is symptom, diagnosis, root cause, fix, and lesson. Where a step was not written down, the incident says so instead of inventing it.
 
 Dates are 2026.
 
@@ -16,9 +16,7 @@ Dates are 2026.
 | 08 | Nov 7 | In progress | libvirt NAT network would not start | [security-lab](../_staging/security-lab/troubleshooting/incident-08-libvirt-nat.md) |
 | 09 | Nov 4 | Built | `dd` of the install USB failed twice | [security-lab](../_staging/security-lab/troubleshooting/incident-09-dd-usb.md) |
 
-Incidents 06 to 09 belong with the pentest laptop. They are staged under `_staging/security-lab/` until that repo exists.
-
-TODO(Marlo): a one-line note about a 1 Gbps NIC and a 2 Gbps internet plan was left out. The only source was one sentence, with no host and no measured speeds. If you want it in the log, add the host and the speeds you measured. I am not writing that incident from the sentence alone.
+Incidents 06 to 09 are in [`_staging/security-lab/`](../_staging/security-lab/README.md) until that tree is on <https://github.com/mrgravityrune/security-lab>.
 
 ## Firmware incidents
 

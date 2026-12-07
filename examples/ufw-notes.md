@@ -16,5 +16,3 @@ sudo ufw allow 41641/udp                                   # direct Tailscale co
 ```
 
 Docker can still publish around ufw. Bind container ports to `<MEDIA_SERVER_IP>` or `127.0.0.1` and check `ss -tlnp`. See [docs/08-security-hardening.md](../docs/08-security-hardening.md).
-
-TODO(Marlo): when you apply this, paste `sudo ufw status verbose` with addresses removed.

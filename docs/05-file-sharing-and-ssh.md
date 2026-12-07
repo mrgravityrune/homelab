@@ -21,9 +21,7 @@ sudo smbpasswd -a <USER>
 
 On Windows I mapped the share as a network drive.
 
-On Fedora I added a CIFS line to `/etc/fstab`. The shape of that line is [examples/fstab-cifs.example](../examples/fstab-cifs.example). The first attempt failed on credentials, a duplicate fstab line, and a command that ran in the wrong shell. See [incident 04](../troubleshooting/incident-04-samba-cifs.md).
-
-TODO(Marlo): confirm the Fedora mount actually comes up. The notes stop before a successful `mount` output.
+On Fedora I added a CIFS line to `/etc/fstab`. The shape of that line is [examples/fstab-cifs.example](../examples/fstab-cifs.example). The first attempt failed on credentials, a duplicate fstab line, and a command that ran in the wrong shell. See [incident 04](../troubleshooting/incident-04-samba-cifs.md). The notes stop before a successful `mount` output.
 
 The credential file is mode `600` and is not committed. `.gitignore` ignores `*.cred`.
 
@@ -44,7 +42,7 @@ Host jackal
     IdentityFile ~/.ssh/id_ed25519
 ```
 
-TODO(Marlo): this is the shape, not a dump of the real file. Do not paste the real file.
+That block is the shape of the alias. It is not a copy of the real file.
 
 On the Windows install, before the migration, I set the ssh-agent service to start automatically. SFTP and RDP bookmarks pointed at the server over Tailscale.
 

@@ -6,16 +6,12 @@ The host is a ThinkPad T470 I call `coyote`. It runs EndeavourOS (Arch-based). A
 
 I only test systems I own or have written permission to test. The full rule is [SCOPE-AND-LEGALITY.md](SCOPE-AND-LEGALITY.md).
 
-Notes drafted with AI assistance from my own build logs; commands and configs are mine and sanitised.
-
-TODO(Marlo): delete the sentence above if you do not want that disclosure on the public page.
-
 ## Status
 
 | Piece | Status |
 |---|---|
 | EndeavourOS (Arch-based) on the T470 | Built |
-| Manual Arch-style install on Nov 3, before EndeavourOS | Built (history). TODO(Marlo): confirm whether that install was wiped |
+| Manual Arch-style install on Nov 3, before EndeavourOS | Built (history). Whether it was wiped is open. See the host page. |
 | sshd and Tailscale on the laptop | Built (details unconfirmed) |
 | Kali VM under KVM | In progress / Built (details unconfirmed). I have confirmed the VM exists |
 | libvirt `default` NAT network | Fix recommended Nov 7. End result not confirmed |

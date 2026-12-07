@@ -15,7 +15,7 @@ Bootstrap DNS is what a DNS-over-HTTPS upstream needs in order to resolve its ow
 
 In [incident 01](../troubleshooting/incident-01-dns-bootstrap.md) the bootstrap resolver only worked through a VPN tunnel. When that path was down, AdGuard could not reach its upstreams, and DNS failed for clients using it.
 
-TODO(Marlo): write the upstream and bootstrap addresses that are live today. Add a screenshot of the AdGuard DNS settings page with anything personal cropped out.
+The live upstream and bootstrap addresses are not written down here.
 
 ## Rebuild-plan values (not a claim about production)
 

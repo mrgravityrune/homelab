@@ -11,8 +11,6 @@
 - [ ] Hostname is `control` on the OS and on Tailscale
 - [ ] DNS is the two AdGuard servers
 
-TODO(Marlo): add the RPM Fusion commands you actually ran, if you want them in this file. I am not reconstructing them from memory.
-
 ## Part A. Windows 11 Pro
 
 This is the same PC, before Oct 28 2026.

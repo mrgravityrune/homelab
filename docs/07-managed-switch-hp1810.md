@@ -10,8 +10,6 @@
 - [ ] There is exactly one cable from the switch to the router
 - [ ] The management address is a reserved address on `<LAN_SUBNET>`, not the factory address
 
-TODO(Marlo): add a screenshot of the switch's system information page if you want PL.1.5 next to a picture. Do not include the password.
-
 ## Hardware
 
 HP 1810-24G, model J9803A. 24 gigabit copper ports and 2 SFP ports. It is web-managed. There is no console port. It can do VLANs, port mirroring, and link aggregation. I have not configured those yet.

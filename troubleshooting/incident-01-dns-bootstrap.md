@@ -10,11 +10,7 @@ DNS stopped working across the home network. Devices that use the AdGuard resolv
 
 ## Diagnosis
 
-The detailed checks are not in the notes I can re-read. What I can say is that the failure traced back to AdGuard's bootstrap DNS setting.
-
-TODO(Marlo): add what you tested. Useful checks would be `nslookup` against each resolver, the AdGuard query log, and whether a VPN was connected. Write the checks you actually ran.
-
-TODO(Marlo): add the exact date, and a screenshot of the DNS settings with nothing personal in the frame.
+The detailed checks are not in the notes I can re-read. What I can say is that the failure traced back to AdGuard's bootstrap DNS setting. The date above is a range, not a single day.
 
 ## Root cause
 
@@ -24,11 +20,9 @@ I am describing it as a bootstrap resolver reachable only through a VPN tunnel. 
 
 ## Fix
 
-I replaced the bootstrap and fallback with public resolvers that are reachable without a VPN. I also added a second AdGuard Home instance on `jackal` (media-server) as backup DNS, so one failure does not take name resolution down for the house.
+I replaced the bootstrap and fallback with public resolvers that are reachable without a VPN. I also added a second AdGuard Home instance on `jackal` (media-server) as backup DNS, so one failure does not take name resolution down for the house. The exact addresses from that day are not in these notes.
 
-TODO(Marlo): record the exact resolver addresses you set that day.
-
-The rebuild plan, which is not automatically what I set during this outage, uses Quad9 `9.9.9.9` and fallback `149.112.112.112`. Those addresses are written as planned values in [network and DNS](../docs/02-network-and-dns.md).
+The rebuild plan, which is not what I am claiming I set during this outage, uses Quad9 `9.9.9.9` and fallback `149.112.112.112`. Those addresses are written as planned values in [network and DNS](../docs/02-network-and-dns.md).
 
 ## Lesson
 

@@ -10,13 +10,10 @@
 - [ ] Plex is a system service, and Plex remote access is off
 - [ ] Homepage and Watchtower are running
 - [ ] A nightly job copies configs to `/data/backups`
-- [ ] You have not listed Immich here unless you mean to
 
-TODO(Marlo): paste `docker compose ps` if you want a public proof of what is running. Do not add a container count.
+TODO(Marlo): add the `docker compose ps` status. Do not add a container count.
 
-TODO(Marlo): confirm whether Immich (photo library) runs on `jackal`. It is left out until you say so.
-
-TODO(Marlo): paste the backup command or timer. "Nightly" is what I recorded. The script text is not in these notes.
+The backup job is recorded as nightly. The script text is not in these notes.
 
 ## Layout
 
@@ -41,9 +38,7 @@ I am listing roles, not a full compose file.
 | Watchtower | Pulls updated images for the Compose project. | Built |
 | Samba | File share of the data disk. Write-up: [files and SSH](05-file-sharing-and-ssh.md). | Built |
 
-Ports that Compose publishes are bound to `<MEDIA_SERVER_IP>` on purpose. Docker adds its own firewall rules and bypasses ufw. Binding to the LAN address, or to `127.0.0.1`, keeps the port off other interfaces. I then check with `ss -tlnp`. See [hardening](08-security-hardening.md).
-
-TODO(Marlo): paste a redacted `ss -tlnp` from `jackal`.
+Ports that Compose publishes are bound to `<MEDIA_SERVER_IP>` on purpose. Docker adds its own firewall rules and bypasses ufw. Binding to the LAN address, or to `127.0.0.1`, keeps the port off other interfaces. I check with `ss -tlnp`. See [hardening](08-security-hardening.md).
 
 ## Backups
 

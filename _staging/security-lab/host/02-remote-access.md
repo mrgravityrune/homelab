@@ -15,7 +15,7 @@ I enabled `sshd` and Tailscale on the laptop, and I use Termius on my phone. I d
 
 ufw rules, if I turn the firewall on, have to be added before `ufw enable`. Otherwise I lock out SSH. **Status of those rules: Planned.** The command block is in the homelab repo: [examples/ufw-notes.md](https://github.com/mrgravityrune/homelab/blob/main/examples/ufw-notes.md).
 
-TODO(Marlo): confirm `systemctl status sshd` and `tailscale status` on the laptop. Paste nothing that contains an address or a tailnet name.
+TODO(Marlo): record `systemctl is-active sshd` and `systemctl is-active tailscaled` on coyote. Do not include an address or a tailnet name.
 
 ## Related
 

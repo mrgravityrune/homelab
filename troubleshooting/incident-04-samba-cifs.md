@@ -40,7 +40,7 @@ exit
 sudo systemctl daemon-reload && sudo mount -a
 ```
 
-TODO(Marlo): confirm it mounted. No note I can re-read shows a successful mount after these fixes.
+No note shows a successful mount after these fixes.
 
 ## Lesson
 

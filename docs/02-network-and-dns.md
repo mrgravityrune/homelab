@@ -9,11 +9,8 @@
 - [ ] Workstation DNS is `hyena`, then `jackal`
 - [ ] AdGuard's web UI on `hyena` is port 80
 - [ ] The jackal AdGuard container uses host networking
-- [ ] You have written down the upstream and bootstrap DNS that are live today
 
-TODO(Marlo): write down the upstream and bootstrap DNS that are live today. The Quad9 addresses further down are the rebuild plan, not a claim about what is running.
-
-TODO(Marlo): confirm whether the direct cable is plugged in. It was tested on Oct 25 and unplugged by Oct 28.
+The live upstream and bootstrap addresses are not written down. The Quad9 addresses further down are the rebuild plan. The direct cable was tested on Oct 25 and was unplugged by Oct 28.
 
 ## Topology
 

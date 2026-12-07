@@ -21,6 +21,4 @@ sudo tailscale set --accept-routes
 
 On a machine that is already on the LAN, leave accept-routes off. Accepting the route sent local traffic into Tailscale. See [incident 02](../troubleshooting/incident-02-tailscale-routes.md).
 
-`hyena` is recorded as a subnet router and an exit node. **Status: Built (details unconfirmed).** I do not use an exit node to reach home services. An exit node would send all internet traffic through the house.
-
-TODO(Marlo): confirm the approved routes in the admin console. Do not paste the tailnet name or device list.
+`hyena` is recorded as a subnet router and an exit node. **Status: Built (details unconfirmed).** I do not use an exit node to reach home services. An exit node would send all internet traffic through the house. Route approval in the admin console is part of that unconfirmed detail. Tailnet names and device lists stay out of this repo.

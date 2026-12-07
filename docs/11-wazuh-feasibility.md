@@ -9,9 +9,7 @@ An earlier template of this repository's README described a Wazuh manager on `ja
 - [ ] Still not installed
 - [ ] Hyena's size is written down before any install decision
 
-TODO(Marlo): if you did install Wazuh after these notes, replace this page with the date and the host. If you did not, leave the status as Planned.
-
-TODO(Marlo): on `hyena`, run `nproc && free -h && df -h /` and paste the result here before choosing a manager host.
+Hyena's CPU, RAM, and disk are not written down. That measurement is on the [hosts page](01-overview-and-hosts.md). Wazuh stays Planned until a manager host is chosen.
 
 ## The question
 

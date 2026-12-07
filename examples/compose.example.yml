@@ -1,7 +1,6 @@
 # illustrative subset of ~/mediaserver
 # Not a full list of services. Not a copy of the live file.
-# TODO(Marlo): replace every placeholder with the matching line from your
-# compose file. Do not add secrets. Do not paste the full service list.
+# Placeholders only. No secrets.
 #
 # Docker publishes ports with its own iptables rules, which bypass ufw.
 # Ports below are bound to <MEDIA_SERVER_IP> (or use 127.0.0.1) on purpose.

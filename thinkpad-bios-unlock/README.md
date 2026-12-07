@@ -5,8 +5,6 @@ A hands-on BIOS firmware project: removing a BIOS supervisor password from a Len
 ## Why
 I bought this ThinkPad T470 used on eBay. It arrived factory-reset to Windows 10 Pro with a BIOS supervisor password set by a previous owner. I wanted to change firmware settings on a laptop I use, and a password I do not know gets in the way of that.
 
-TODO(Marlo): rewrite this Why in your own words. On Nov 7 your working list did not mention firmware at all. Say if this folder should stay in the public repo.
-
 ## The Journey (read in order)
 1. [CH341A Programmer Mod](01-ch341a-mod.md)
 2. [BIOS Dump & Verify](02-bios-dump.md)

@@ -37,5 +37,3 @@ The setup steps are in [the switch page](../docs/07-managed-switch-hp1810.md).
 ## Lesson
 
 Check factory defaults in the vendor's documentation instead of guessing. Run `ip -br addr` before debugging the browser. `ip addr flush` clears stacked addresses. Use one uplink, or the switch and the router form a loop.
-
-TODO(Marlo): add a screenshot of the system page showing PL.1.5, with no password in the frame.

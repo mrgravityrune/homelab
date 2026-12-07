@@ -8,8 +8,6 @@
 
 SSH to the server was closed. The client reported connection refused, after repeated failed logins from one client address.
 
-TODO(Marlo): confirm what triggered the failed logins before this page says anything more specific about the cause. The symptom stays "repeated failed logins from one client."
-
 ## Diagnosis
 
 Other services on the server were still up, so it was not a host outage. That pointed at fail2ban. On the server:

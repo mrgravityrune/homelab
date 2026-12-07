@@ -4,10 +4,6 @@ Self-taught IT / help desk candidate in Eugene, OR. I build and break (my own) n
 
 Everything here is from personal projects, documented as I go. I do not have a degree, a certification, or professional IT experience. I am looking for entry-level remote IT support / help desk roles.
 
-Notes drafted with AI assistance from my own build logs; commands and configs are mine and sanitised.
-
-TODO(Marlo): delete the sentence above if you do not want that disclosure on your profile.
-
 ## What I'm doing now
 
 - Running a home lab since October 2026: DNS filtering with a backup resolver, remote access with Tailscale, Docker Compose services, and a managed switch.
@@ -20,8 +16,6 @@ TODO(Marlo): delete the sentence above if you do not want that disclosure on you
 |---|---|
 | [homelab](https://github.com/mrgravityrune/homelab) | The home network: DNS, Tailscale, the media server, the switch, and the mistakes. |
 | [security-lab](https://github.com/mrgravityrune/security-lab) | The ThinkPad, the Kali VM, and a study plan that is not checked off. |
-
-TODO(Marlo): the security-lab link works after that public repo exists. The files are staged in homelab under `_staging/security-lab/` until then.
 
 ## Write-ups
 

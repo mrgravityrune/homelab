@@ -8,7 +8,9 @@
 - [ ] You are fine with the Nov 3 package list below
 - [ ] The desktop line (one sentence) is all you want said about the session
 
-TODO(Marlo): confirm whether the Nov 3 manual install was wiped when you moved to EndeavourOS. These notes say the machine now runs EndeavourOS (Arch-based). They do not claim both installs are still on disk.
+The machine runs EndeavourOS (Arch-based). These notes do not claim the Nov 3 manual install is still on disk.
+
+TODO(Marlo): say whether the Nov 3 manual install was wiped.
 
 ## Where the machine came from
 

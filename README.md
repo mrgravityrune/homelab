@@ -4,10 +4,6 @@ A small home network I built from scratch in 2026 to learn Linux administration,
 
 I started in October 2026. I am self-taught. I do not have a degree, a professional IT job, or a certification. I want an entry-level remote help desk or IT support role. This repository is the lab record: what is running, what is unfinished, and what is only a plan.
 
-Notes drafted with AI assistance from my own build logs; commands and configs are mine and sanitised.
-
-TODO(Marlo): delete the sentence above if you do not want that disclosure on the public page.
-
 ## Status tags
 
 I use these words as written. A Planned item is not running.
@@ -29,15 +25,9 @@ I use these words as written. A Planned item is not running.
 | pentest-laptop | `coyote` | ThinkPad T470. Kaby Lake, Intel HD 620, Intel 8265 Wi-Fi. | EndeavourOS (Arch-based), Kali VM under KVM | In progress |
 | managed switch | — | HP 1810-24G (J9803A). 24 gigabit ports and 2 SFP, web-managed. | Firmware PL.1.5 | Built |
 
-Hostnames are lab nicknames. I do not publish Linux account names.
+Hostnames are lab nicknames. I do not publish Linux account names. This PC's hostname is `control`.
 
-TODO(Marlo): confirm you are fine publishing the hostname `control`. The account name stays out of this repo.
-
-TODO(Marlo): hyena's CPU, RAM, and disk were never written down. Add the output of `nproc`, `free -h`, and `df -h /` on the [hosts page](docs/01-overview-and-hosts.md).
-
-Coyote's notes are in [`_staging/security-lab/`](_staging/security-lab/README.md) until that repository exists. The intended public URL is <https://github.com/mrgravityrune/security-lab>.
-
-TODO(Marlo): create the public `security-lab` repo, push the staged tree, point this link at it, and delete `_staging/`.
+Coyote's notes are in [`_staging/security-lab/`](_staging/security-lab/README.md) until they are published at <https://github.com/mrgravityrune/security-lab>.
 
 ## Network
 
@@ -116,7 +106,7 @@ Phones are meant to reach home through Tailscale subnet routes on `jackal` and `
 | [Troubleshooting](troubleshooting/README.md) | Incidents |
 | [Examples](examples/compose.example.yml) | Sanitised snippets |
 | [BIOS unlock](thinkpad-bios-unlock/README.md) | T470 supervisor password removal |
-| [Pentest laptop (staged)](_staging/security-lab/README.md) | Draft of the `security-lab` repo |
+| [Pentest laptop](_staging/security-lab/README.md) | EndeavourOS (Arch-based) and the Kali VM, staged for `mrgravityrune/security-lab` |
 
 ## Security note
 

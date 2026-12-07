@@ -14,9 +14,9 @@ Tick these after you check them yourself. The tags in the sections are the evide
 - [ ] `coyote` is the ThinkPad on EndeavourOS (Arch-based) with a Kali VM
 - [ ] The SSH and remote-desktop notes match how you actually log in
 
-TODO(Marlo): add hyena's CPU count, RAM, and disk. They were never written down. On hyena: `nproc && free -h && df -h /`.
+TODO(Marlo): add hyena's CPU, RAM, and disk. They were never written down. On hyena: `nproc && free -h && df -h /`.
 
-TODO(Marlo): confirm you are fine publishing the hostname `control`. This repo does not use any other name for that PC, and it does not publish the Linux account name.
+The workstation hostname in this repo is `control`. Linux account names are not published.
 
 ## dns-primary / `hyena`
 
@@ -49,7 +49,9 @@ A small Ubuntu desktop, micro-ATX.
 | Desktop | Cinnamon installed alongside the default install |
 | Remote desktop | Enabled. SSH is how I usually log in |
 
-The plan for `/data` on a future rebuild is to mount it by UUID with `nofail`, so a missing disk does not stop boot. Today I only claim the path `/data`. TODO(Marlo): say whether the current mount is already by UUID.
+The plan for `/data` on a future rebuild is to mount it by UUID with `nofail`, so a missing disk does not stop boot. Today the notes only record the path `/data`.
+
+TODO(Marlo): run `findmnt /data` on jackal and record whether the current mount is by UUID.
 
 Apps that run in Docker come from a Compose project in `~/mediaserver`. Plex itself is a normal system service, not a container. The service list, the read-only music mount, and backups are on the [media-server page](04-media-server-jackal.md).
 
@@ -81,9 +83,9 @@ DNS on this PC points at `hyena` first and `jackal` second. The move from Window
 
 A used ThinkPad T470. CPU generation is Kaby Lake, graphics are Intel HD 620, Wi-Fi is an Intel 8265. The installed system is EndeavourOS (Arch-based). A Kali VM runs under KVM.
 
-On Nov 3 I did a manual Arch-style install from the Arch ISO, with systemd-boot. On Nov 4 I wrote an EndeavourOS ISO to a USB stick. The machine runs EndeavourOS (Arch-based) now. TODO(Marlo): confirm whether that manual install was wiped.
+On Nov 3 I did a manual Arch-style install from the Arch ISO, with systemd-boot. On Nov 4 I wrote an EndeavourOS ISO to a USB stick. The machine runs EndeavourOS (Arch-based) now. Whether that manual install was wiped is still open. The note is in [security-lab](../_staging/security-lab/host/01-coyote-endeavouros.md).
 
-The supervisor-password removal is [in this repo](../thinkpad-bios-unlock/README.md). The rest of the laptop notes are staged at [`../_staging/security-lab/`](../_staging/security-lab/README.md) until the `security-lab` repository exists.
+The supervisor-password removal is [in this repo](../thinkpad-bios-unlock/README.md). The rest of the laptop notes are in [`../_staging/security-lab/`](../_staging/security-lab/README.md) until that tree is on <https://github.com/mrgravityrune/security-lab>.
 
 Tailscale and sshd on this laptop: **Built (details unconfirmed).**
 

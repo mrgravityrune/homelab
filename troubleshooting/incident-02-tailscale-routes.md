@@ -10,9 +10,7 @@ The workstation lost working access to the local network when a commercial VPN c
 
 ## Diagnosis
 
-The cause was identified as route acceptance. The step-by-step checks are not in the notes I can re-read.
-
-TODO(Marlo): add the checks you ran (routing table, which interface answered, VPN on and off). Add the exact date if you have it.
+The cause was identified as route acceptance. The step-by-step checks are not in the notes I can re-read. The date above is a range.
 
 ## Root cause
 
