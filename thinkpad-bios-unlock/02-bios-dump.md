@@ -9,7 +9,7 @@
    sudo flashrom -p ch341a_spi -c "W25Q128.V" -r dump2.bin
    sudo flashrom -p ch341a_spi -c "W25Q128.V" -r dump3.bin
    ```
-4. Compared hashes; all three matched (`918a8d99a6daff6a36c184bd0478ceb1d5b73fe49cb44f58f3bfb97518fc9a0c`):
+4. Compared hashes; all three matched. The hash stays with the private dumps and is not published here.
    ```
    sha256sum dump1.bin dump2.bin dump3.bin
    ```
@@ -20,7 +20,7 @@ A triple-matched dump proves a clean read (solid clip contact). Keeping the orig
 
 ## What I Learned
 - Three reads + matching sha256 is the real test of clip contact — a single read can look fine but be corrupt.
-- Keep a second named backup of the original so a stray `-r` can't overwrite your only copy.
+- I keep a second named backup of the original so a stray `-r` cannot overwrite my only copy.
 
 ## Problems Encountered
 - **"Couldn't open device 1a86:5512 / Programmer initialization failed"** — USB access issue; the programmer wasn't enumerating. Fixed by trying different USB ports until it appeared in `lsusb`.

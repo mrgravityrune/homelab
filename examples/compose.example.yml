@@ -1,0 +1,30 @@
+# illustrative subset of ~/mediaserver
+# Not a full list of services. Not a copy of the live file.
+# Placeholders only. No secrets.
+#
+# Docker publishes ports with its own iptables rules, which bypass ufw.
+# Ports below are bound to <MEDIA_SERVER_IP> (or use 127.0.0.1) on purpose.
+# Check with: ss -tlnp
+#
+# AdGuard uses host networking so it can listen on port 53.
+
+services:
+  adguardhome:
+    image: <ADGUARD_IMAGE>
+    network_mode: host
+    volumes:
+      - <ADGUARD_WORK_PATH>:<ADGUARD_WORK_MOUNT>
+      - <ADGUARD_CONF_PATH>:<ADGUARD_CONF_MOUNT>
+
+  navidrome:
+    image: <NAVIDROME_IMAGE>
+    ports:
+      - "<MEDIA_SERVER_IP>:<HOST_PORT>:<CONTAINER_PORT>"
+    volumes:
+      # :ro so the music app cannot change the files
+      - <MUSIC_LIBRARY_PATH>:<CONTAINER_MUSIC_PATH>:ro
+
+  homepage:
+    image: <HOMEPAGE_IMAGE>
+    ports:
+      - "<MEDIA_SERVER_IP>:<HOST_PORT>:<CONTAINER_PORT>"

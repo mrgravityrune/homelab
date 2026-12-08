@@ -1,3 +1,15 @@
+# Firmware images and chip dumps. They contain serials and MAC addresses.
 *.bin
 *.rom
 *.fd
+
+# Secrets and host-specific files. Published notes are Markdown and *.example files.
+.env
+*.cred
+*.key
+*.pem
+*.ovpn
+*.conf
+*.log
+authorized_keys
+id_*

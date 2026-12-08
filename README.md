@@ -1,69 +1,115 @@
 # Homelab
 
-> _One-line description of the lab and its purpose._
+A small home network I built from scratch in 2026 to learn Linux administration, DNS, remote access and network security.
 
-![status](https://img.shields.io/badge/status-active-brightgreen)
-![focus](https://img.shields.io/badge/focus-security%20%7C%20homelab-blue)
+I started in October 2026. I am self-taught. I do not have a degree, a professional IT job, or a certification. I want an entry-level remote help desk or IT support role. This repository is the lab record: what is running, what is unfinished, and what is only a plan.
 
----
+## Status tags
 
-## Overview
-_3–5 sentences: what the lab is, what it runs on, and what you use it for._
+I use these words as written. A Planned item is not running.
 
-## Hardware
-| Host | Role | CPU | RAM | Storage | OS |
-|------|------|-----|-----|---------|----|
-| `jackal` | Primary server — Docker services & SIEM manager | _ _ | _ _ | _ _ | _ _ |
-| `control` | Workstation / daily driver | _ _ | _ _ | _ _ | _ _ |
-| `hyena` | _role_ | _ _ | _ _ | _ _ | _ _ |
+| Tag | Meaning |
+|---|---|
+| Built | I did this. |
+| Built (details unconfirmed) | I treat it as done, and I do not have a saved command output for it. |
+| In progress | Started, not finished. |
+| Planned | Designed or discussed only. Not running. |
+
+## Hosts
+
+| Role | Hostname | What it is | OS | Status |
+|---|---|---|---|---|
+| dns-primary | `hyena` | Old laptop, headless, lid closed, case removed. No built-in Ethernet. Wi-Fi, plus a USB Ethernet adapter. | Debian | Built |
+| media-server | `jackal` | Small desktop. Intel i7-4770, 8 threads, about 14 GB RAM, about 114 GB system volume (LVM), 2 TB USB drive at `/data`. | Ubuntu | Built |
+| workstation | `control` | Daily PC. MSI B560M PRO-VDH WIFI, Intel CPU (my migration notes say i5-11400F), about 31 GB RAM, NVIDIA RTX 2060 Super. Windows 11 Pro until Oct 28 2026, then Fedora on the same hardware. | Fedora | Built |
+| pentest-laptop | `coyote` | ThinkPad T470. Kaby Lake, Intel HD 620, Intel 8265 Wi-Fi. 4 threads, 7.5 GiB RAM, 232 GB NVMe root (16% used) as of Dec 7 2026. | EndeavourOS (Arch-based), kernel 6.18 LTS. Kali VM `KALI` defined, shut off. | Built (OS). VM shut off. |
+| managed switch | — | HP 1810-24G (J9803A). 24 gigabit ports and 2 SFP, web-managed. | Firmware PL.1.5 | Built |
+
+Hostnames are lab nicknames. I do not publish Linux account names. This PC's hostname is `control`.
+
+Coyote's notes are in [security-lab](https://github.com/mrgravityrune/security-lab/blob/main/README.md).
 
 ## Network
-- **Topology:** _ _
-- **Remote access:** Tailscale mesh — _ _
-- **DNS / addressing:** _ _
-- **Segmentation:** _ _
 
-## Services
-### Wazuh SIEM
-- **Purpose:** Centralized security monitoring
-- **Host:** `jackal`
-- **Deployment:** Docker (manager / indexer / dashboard)
-- **Agents:** _control / hyena_
-- **Notes:** _ _
-
-## Security Monitoring
-- **Stack:** Wazuh (manager + indexer + dashboard) + agents
-- **Collected:** _ _
-- **Alerting:** _ _
-- **Detections practiced:** _ _
-
-## Projects
-- [ThinkPad T470 BIOS Supervisor Password Removal](thinkpad-bios-unlock/README.md)
-
-## Setup / Reproducing This Lab
-1. Provision hosts — _ _
-2. Base OS install & hardening — _ _
-3. Tailscale mesh + remote SSH — _ _
-4. Deploy Wazuh (Docker) on `jackal` — _ _
-5. Enroll agents — _ _
-6. Backups — _ _
-
-## Backups & Recovery
-- **What's backed up:** _ _
-- **Where / how often:** _ _
-- **Restore:** _ _
-
-## Lessons Learned / Roadmap
-- _ _
-- **Next:** coreboot on the T470, more detection exercises, Security+
-
-## Architecture Diagram
 ```mermaid
-graph TD
-  NET[Internet] --> TS[Tailscale Mesh]
-  TS --> J[jackal — Wazuh SIEM / Docker]
-  TS --> C[control — workstation + agent]
-  TS --> H[hyena — agent]
-  J -. logs/alerts .-> C
-  J -. logs/alerts .-> H
+flowchart TB
+  isp["ISP gateway / router"]
+  sw["HP 1810-24G switch"]
+  jackal["jackal - media-server"]
+  control["control - workstation"]
+  hyena["hyena - dns-primary"]
+  coyote["coyote - pentest laptop"]
+  phones["phones via Tailscale"]
+  opnsense["OPNsense - planned"]
+  vlan["lab VLAN - planned"]
+  wazuh["Wazuh - planned"]
+
+  isp --> sw
+  sw --> jackal
+  sw --> control
+  isp -. "Wi-Fi" .-> hyena
+  isp -. "Wi-Fi" .-> coyote
+  control -. "direct cable, tested, not permanent" .-> hyena
+  phones --> jackal
+  phones --> hyena
+  opnsense -.-> isp
+  vlan -.-> sw
+  vlan -.-> coyote
+  wazuh -.-> jackal
 ```
+
+Wired links are solid. Wi-Fi and the direct cable are dotted. OPNsense, the lab VLAN, and Wazuh are dotted and labeled planned. They are not built. The direct cable between `control` and `hyena` was tested on Oct 25 and was unplugged by Oct 28.
+
+Phones are meant to reach home through Tailscale subnet routes on `jackal` and `hyena`. Those route details are unconfirmed. I have not confirmed that the router has no port forwards. See [remote access](docs/03-remote-access-tailscale.md).
+
+## What is built
+
+- AdGuard Home on `hyena` is primary LAN DNS. The web UI is on port 80.
+- A second AdGuard Home on `jackal` is backup DNS. It is a container with host networking so it can listen on port 53.
+- Tailscale on the servers, the workstation, and my phone. Family members use it to reach the media and music servers from their phones (details unconfirmed). Plex remote access stays off.
+- Docker Compose on `jackal` from `~/mediaserver`. Named services are on the [media-server page](docs/04-media-server-jackal.md). I am not publishing a container count.
+- Samba on `jackal`. SSH key-only login and fail2ban on `jackal`.
+- Nightly backups of the compose project and configs to `/data/backups` (details unconfirmed). A restore test is planned, not done.
+- Workstation cleanup on Windows, then a move to Fedora on Oct 28 2026.
+- HP 1810-24G factory-reset, password set, one uplink to the router. VLANs are not configured.
+- Supervisor-password removal on the ThinkPad, written up in [thinkpad-bios-unlock/](thinkpad-bios-unlock/README.md).
+- Security+ SY0-701 practice questions and acronym flashcards from Oct 29 to Nov 2 2026. I do not hold Security+, Network+, or any other certification. I have no exam date.
+
+## In progress
+
+- Kali VM `KALI` on `coyote` under KVM/libvirt. It is defined and was shut off on Dec 7 2026. libvirt's `default` NAT network was active and set to autostart. That network is not an isolated lab. A recorded boot of the VM is still open, and the USB Wi-Fi adapter was not plugged in that day.
+
+## Planned
+
+- Rebuild the media server by hand, in git, so I can explain every step.
+- A real restore of the nightly backups.
+- Host firewall rules (ufw default-deny, and a written firewalld policy on Fedora). Fedora already runs firewalld as the default firewall. I have not finished a ruleset.
+- Tailscale ACLs, a lab VLAN, port mirroring, and OPNsense.
+- Monitoring, starting with Uptime Kuma, then Ansible for the rebuild.
+- Wazuh, after a machine is chosen. An earlier template of this README listed Wazuh as a service on `jackal`. That was wrong. It is not installed. See [the feasibility note](docs/11-wazuh-feasibility.md).
+
+## Pages
+
+| Page | What it covers |
+|---|---|
+| [Hosts](docs/01-overview-and-hosts.md) | Hardware, OS, and how I reach each machine |
+| [Network and DNS](docs/02-network-and-dns.md) | Addressing, AdGuard, the direct cable |
+| [Tailscale](docs/03-remote-access-tailscale.md) | Remote access without open ports |
+| [Media server](docs/04-media-server-jackal.md) | Services on `jackal`, and backups |
+| [Files and SSH](docs/05-file-sharing-and-ssh.md) | Samba, SSH keys, Wake-on-LAN |
+| [Workstation](docs/06-workstation-windows-to-fedora.md) | Windows cleanup, then Fedora |
+| [Switch](docs/07-managed-switch-hp1810.md) | HP 1810-24G setup and the old firmware |
+| [Hardening](docs/08-security-hardening.md) | Controls in place, and firewall rules not applied yet |
+| [Rebuild plan](docs/09-rebuild-plan.md) | Planned hand rebuild |
+| [Roadmap](docs/10-roadmap.md) | Later work, all unchecked |
+| [Wazuh note](docs/11-wazuh-feasibility.md) | Planned. Not installed |
+| [Troubleshooting](troubleshooting/README.md) | Incidents |
+| [Examples](examples/compose.example.yml) | Sanitised snippets |
+| [BIOS unlock](thinkpad-bios-unlock/README.md) | T470 supervisor password removal |
+| [Pentest laptop](https://github.com/mrgravityrune/security-lab/blob/main/README.md) | EndeavourOS (Arch-based) and the Kali VM |
+
+## Security note
+
+I do not publish real home-LAN addresses, tailnet names, MAC addresses, account names, keys, or passwords. Placeholders look like `<LAN_SUBNET>`. The numeric addresses that do appear are HP's factory default `192.168.2.10`, a temporary address on that same factory subnet, a wrong guess and a typo from switch setup, Quad9's public resolvers in the rebuild plan (`9.9.9.9` and `149.112.112.112`), and localhost `127.0.0.1`.
+
+Lab nicknames (`hyena`, `jackal`, `control`, `coyote`) are the only hostnames in this repo.
