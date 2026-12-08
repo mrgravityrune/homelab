@@ -35,7 +35,7 @@ Each line is something I have done at home, or study I can point at. Planned too
 | Network hardware | Factory-reset, locked down, and deployed a used HP managed switch. Looked up an old firmware CVE and decided to keep it on the LAN. Built. |
 | Windows administration | Disk-space recovery, Defender Controlled Folder Access left on, Wake-on-LAN, and setup for a family member who is not technical. Built. |
 | Troubleshooting | Separate DNS from connectivity. Read logs and boot entries. Check the vendor's document instead of guessing. Incidents 04 through 08. Built. |
-| Virtualisation | KVM/libvirt, NAT versus a Wi-Fi bridge, USB passthrough. The VM exists. The end state of the network is unconfirmed. Built (details unconfirmed). |
+| Virtualisation | KVM/libvirt on EndeavourOS (Arch-based). The default NAT network was active on Dec 7 2026. The Kali VM is defined and was shut off. The USB Wi-Fi adapter was not detected that day. Built for the hypervisor. A recorded VM boot is still open. |
 | Firmware hygiene | Three matching chip reads, keep the original, recover from a failed flash. [T470 write-up](https://github.com/mrgravityrune/homelab/blob/main/thinkpad-bios-unlock/README.md). Built. |
 | Documentation | Git, `.gitignore` for secrets, sanitised config examples. Built. |
 | Security concepts (study, not a job) | Defence in depth, least privilege (read-only mounts), segmentation (VLANs are planned), and a written scope rule for testing. Security+ study in progress. No certifications. |

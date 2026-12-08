@@ -22,7 +22,7 @@ I use these words as written. A Planned item is not running.
 | dns-primary | `hyena` | Old laptop, headless, lid closed, case removed. No built-in Ethernet. Wi-Fi, plus a USB Ethernet adapter. | Debian | Built |
 | media-server | `jackal` | Small desktop. Intel i7-4770, 8 threads, about 14 GB RAM, about 114 GB system volume (LVM), 2 TB USB drive at `/data`. | Ubuntu | Built |
 | workstation | `control` | Daily PC. MSI B560M PRO-VDH WIFI, Intel CPU (my migration notes say i5-11400F), about 31 GB RAM, NVIDIA RTX 2060 Super. Windows 11 Pro until Oct 28 2026, then Fedora on the same hardware. | Fedora | Built |
-| pentest-laptop | `coyote` | ThinkPad T470. Kaby Lake, Intel HD 620, Intel 8265 Wi-Fi. | EndeavourOS (Arch-based), Kali VM under KVM | In progress |
+| pentest-laptop | `coyote` | ThinkPad T470. Kaby Lake, Intel HD 620, Intel 8265 Wi-Fi. 4 threads, 7.5 GiB RAM, 232 GB NVMe root (16% used) as of Dec 7 2026. | EndeavourOS (Arch-based), kernel 6.18 LTS. Kali VM `KALI` defined, shut off. | Built (OS). VM shut off. |
 | managed switch | — | HP 1810-24G (J9803A). 24 gigabit ports and 2 SFP, web-managed. | Firmware PL.1.5 | Built |
 
 Hostnames are lab nicknames. I do not publish Linux account names. This PC's hostname is `control`.
@@ -77,7 +77,7 @@ Phones are meant to reach home through Tailscale subnet routes on `jackal` and `
 
 ## In progress
 
-- Kali VM on `coyote` under KVM/libvirt. I have confirmed the VM. It uses libvirt's default NAT network, which is not an isolated lab. The network-start problem in the security-lab notes is not confirmed fixed.
+- Kali VM `KALI` on `coyote` under KVM/libvirt. It is defined and was shut off on Dec 7 2026. libvirt's `default` NAT network was active and set to autostart. That network is not an isolated lab. A recorded boot of the VM is still open, and the USB Wi-Fi adapter was not plugged in that day.
 
 ## Planned
 

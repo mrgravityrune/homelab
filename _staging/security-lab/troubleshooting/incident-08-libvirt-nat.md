@@ -1,7 +1,7 @@
 # Incident 08: libvirt default network would not start
 
-**Status:** fix recommended. End result not confirmed.
-**Date:** Nov 7 2026
+**Status:** Resolved. Checked Dec 7 2026: `libvirtd` is active, and the `default` NAT network is active and set to autostart.
+**Date:** Nov 7 2026. Confirmed Dec 7 2026.
 **Where:** `coyote`, EndeavourOS (Arch-based), virt-manager and libvirt.
 
 ## Symptom
@@ -27,7 +27,7 @@ sudo virsh net-autostart default
 
 If that still fails, set `firewall_backend = "nftables"` in `/etc/libvirt/network.conf`.
 
-The end result is not confirmed. This incident stays open. The open check is on the [Kali VM page](../host/03-kvm-kali-vm.md).
+On Dec 7 2026 the network was up, so this incident is closed. The current state is on the [Kali VM page](../host/03-kvm-kali-vm.md).
 
 ## Lesson
 

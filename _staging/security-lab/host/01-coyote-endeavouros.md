@@ -1,16 +1,18 @@
 # `coyote`: EndeavourOS (Arch-based)
 
-**Status:** Built for the installed OS. One open question about the Nov 3 install is below.
+**Status:** Built. Read on the machine Dec 7 2026.
 
 ## Verification
 
-- [ ] The laptop you are using is the T470 on EndeavourOS (Arch-based)
-- [ ] You are fine with the Nov 3 package list below
-- [ ] The desktop line (one sentence) is all you want said about the session
+- [ ] The Dec 7 readings below still match the laptop
 
-The machine runs EndeavourOS (Arch-based). These notes do not claim the Nov 3 manual install is still on disk.
+## Hardware (Dec 7 2026)
 
-TODO(Marlo): say whether the Nov 3 manual install was wiped.
+- 4 CPU threads
+- 7.5 GiB RAM
+- 232 GB NVMe root, 16% used
+- Kaby Lake, Intel HD 620, Intel 8265 Wi-Fi
+- Running kernel: 6.18 LTS
 
 ## Where the machine came from
 
@@ -18,21 +20,21 @@ I bought the ThinkPad T470 used. It had a BIOS supervisor password set by a prev
 
 ## Install history
 
-On Nov 3 I did a manual Arch-style install via the Arch ISO (systemd-boot), before moving to EndeavourOS.
+On Nov 3 I did a manual Arch-style install via the Arch ISO (systemd-boot). That install was wiped.
 
-Partitions, described generically: EFI system partition, swap, root, and home, on the NVMe drive. I am not publishing device paths. In the chroot I installed the bootloader with `bootctl install`.
+On Nov 4 2026 I installed EndeavourOS fresh. `pacman.log` on the machine starts 2026-11-04, which is how the fresh install is dated. Writing that ISO to a USB stick failed twice for shell reasons. See [incident 09](../troubleshooting/incident-09-dd-usb.md).
 
-Packages I installed for this Kaby Lake machine:
+The installed system is **EndeavourOS (Arch-based)**. On Dec 7 2026 it was running kernel 6.18 LTS.
+
+The Nov 3 boot problems are [incident 06](../troubleshooting/incident-06-install-would-not-boot.md). DNS on that wiped install is [incident 07](../troubleshooting/incident-07-wifi-no-dns.md). Those notes are history. They are not the current disk.
+
+Partitions on the wiped install, described generically: EFI system partition, swap, root, and home, on the NVMe drive. I am not publishing device paths. In the chroot I installed the bootloader with `bootctl install`.
+
+Packages from that wiped install, for this Kaby Lake machine:
 
 ```text
 intel-ucode mesa vulkan-intel intel-media-driver linux-firmware sof-firmware alsa-ucm-conf networkmanager iwd fwupd tlp
 ```
-
-On Nov 4 I wrote an EndeavourOS ISO to a USB stick with `dd`. That attempt failed twice for shell reasons. See [incident 09](../troubleshooting/incident-09-dd-usb.md).
-
-The installed system now is **EndeavourOS (Arch-based)**.
-
-The manual install's boot problems are [incident 06](../troubleshooting/incident-06-install-would-not-boot.md). DNS on that fresh install is [incident 07](../troubleshooting/incident-07-wifi-no-dns.md).
 
 ## Desktop
 

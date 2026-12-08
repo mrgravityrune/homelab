@@ -81,13 +81,13 @@ DNS on this PC points at `hyena` first and `jackal` second. The move from Window
 
 **Status:** In progress for the lab VM. The OS install is Built.
 
-A used ThinkPad T470. CPU generation is Kaby Lake, graphics are Intel HD 620, Wi-Fi is an Intel 8265. The installed system is EndeavourOS (Arch-based). A Kali VM runs under KVM.
+A used ThinkPad T470. CPU generation is Kaby Lake, graphics are Intel HD 620, Wi-Fi is an Intel 8265. Checked Dec 7 2026: 4 CPU threads, 7.5 GiB RAM, 232 GB NVMe root with 16% used, running kernel 6.18 LTS.
 
-On Nov 3 I did a manual Arch-style install from the Arch ISO, with systemd-boot. On Nov 4 I wrote an EndeavourOS ISO to a USB stick. The machine runs EndeavourOS (Arch-based) now. Whether that manual install was wiped is still open. The note is in [security-lab](../_staging/security-lab/host/01-coyote-endeavouros.md).
+The installed system is EndeavourOS (Arch-based). On Nov 3 I did a manual Arch-style install from the Arch ISO, with systemd-boot. That install was wiped. `pacman.log` starts 2026-11-04, so EndeavourOS was installed fresh that day. The note is in [security-lab](../_staging/security-lab/host/01-coyote-endeavouros.md).
 
 The supervisor-password removal is [in this repo](../thinkpad-bios-unlock/README.md). The rest of the laptop notes are in [`../_staging/security-lab/`](../_staging/security-lab/README.md) until that tree is on <https://github.com/mrgravityrune/security-lab>.
 
-Tailscale and sshd on this laptop: **Built (details unconfirmed).**
+`sshd`, `tailscaled`, and `libvirtd` were active on Dec 7. **Status: Built.** The Kali VM is defined as `KALI` and was shut off. libvirt's `default` NAT network was active and set to autostart.
 
 ## Managed switch
 

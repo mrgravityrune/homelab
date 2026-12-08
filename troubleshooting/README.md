@@ -13,10 +13,11 @@ Dates are 2026.
 | 05 | Nov 6 to 7 | Built | Switch web page would not open | [HP 1810](incident-05-hp1810-unreachable.md) |
 | 06 | Nov 3 | Built | Manual install would not boot | [security-lab](../_staging/security-lab/troubleshooting/incident-06-install-would-not-boot.md) |
 | 07 | Nov 3 | Built | Wi-Fi up, names did not resolve | [security-lab](../_staging/security-lab/troubleshooting/incident-07-wifi-no-dns.md) |
-| 08 | Nov 7 | In progress | libvirt NAT network would not start | [security-lab](../_staging/security-lab/troubleshooting/incident-08-libvirt-nat.md) |
+| 08 | Nov 7 | Resolved Dec 7 | libvirt NAT network would not start | [security-lab](../_staging/security-lab/troubleshooting/incident-08-libvirt-nat.md) |
 | 09 | Nov 4 | Built | `dd` of the install USB failed twice | [security-lab](../_staging/security-lab/troubleshooting/incident-09-dd-usb.md) |
+| 10 | Dec 7 | Resolved | `tailscaled` crash loop, no backend | [security-lab](../_staging/security-lab/troubleshooting/incident-10-tailscaled-no-backend.md) |
 
-Incidents 06 to 09 are in [`_staging/security-lab/`](../_staging/security-lab/README.md) until that tree is on <https://github.com/mrgravityrune/security-lab>.
+Incidents 06 to 10 are in [`_staging/security-lab/`](../_staging/security-lab/README.md) until that tree is on <https://github.com/mrgravityrune/security-lab>.
 
 ## Firmware incidents
 
