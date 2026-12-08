@@ -13,7 +13,7 @@
 The T470 enforces an Insyde/Phoenix H2O firmware signature check backed by Intel Boot Guard, whose root key is fused into the PCH (inside the CPU package). Patching the *current* BIOS breaks the signature, and Boot Guard refuses to run it. Re-signing or hex-editing the image cannot defeat a fused root key, and the dkade `resign_bios.py` script is hardcoded for the T540p layout and can't find the key structure on Kaby Lake — so the re-sign "surgery" plan is **not applicable** on this platform.
 
 ## What I Learned
-- Boot Guard is a hardware root of trust — you can't out-edit a fused key.
+- Boot Guard is a hardware root of trust. I cannot out-edit a fused key.
 - The 8-fast-beeps-different-tones + black screen is the signature-failure signature; 1 beep is a healthy POST.
 - Always keep the verified original handy: reflashing `dump1.bin` immediately recovered the machine.
 
