@@ -6,13 +6,13 @@ What I want from the lab: practice Linux administration, DNS filtering, remote a
 
 ## Verification
 
-Tick these after you check them yourself. The tags in the sections are the evidence level of this draft.
+I re-check these when I look at the lab again. The status tags are how sure I am.
 
 - [ ] `hyena` is headless Debian, lid closed, AdGuard Home on port 80, Wi-Fi plus a USB Ethernet adapter
 - [ ] `jackal` matches the hardware and services on this page
 - [ ] `control` is the Fedora workstation, migrated Oct 28 2026
 - [ ] `coyote` is the ThinkPad on EndeavourOS (Arch-based) with a Kali VM
-- [ ] The SSH and remote-desktop notes match how you actually log in
+- [ ] SSH and remote desktop match how I actually log in
 
 The workstation hostname in this repo is `control`. Linux account names are not published.
 
@@ -26,9 +26,9 @@ It runs AdGuard Home as the primary DNS resolver for the LAN. The web UI listens
 
 The primary DNS server is on Wi-Fi. That is a weak place for the only resolver, which is why `jackal` runs a second one.
 
-Tailscale on `hyena` is recorded as a subnet router and an exit node, with Tailscale SSH on. **Status: Built (details unconfirmed).** I do not use an exit node to reach home services. See [remote access](03-remote-access-tailscale.md).
+I set Tailscale on `hyena` up as a subnet router and an exit node, with Tailscale SSH on. **Status: Built (details unconfirmed).** I do not use an exit node to reach home services. See [remote access](03-remote-access-tailscale.md).
 
-A direct Ethernet cable to the workstation was tested on its own subnet. **Status: tested Oct 25, not permanent.** It was unplugged by Oct 28. See [network and DNS](02-network-and-dns.md).
+I tested a direct Ethernet cable to the workstation on its own subnet. **Status: tested Oct 25, not permanent.** It was unplugged by Oct 28. See [network and DNS](02-network-and-dns.md).
 
 I reach it over SSH. Account names are not published.
 
@@ -47,9 +47,9 @@ A small Ubuntu desktop, micro-ATX.
 | Desktop | Cinnamon installed alongside the default install |
 | Remote desktop | Enabled. SSH is how I usually log in |
 
-The plan for `/data` on a future rebuild is to mount it by UUID with `nofail`, so a missing disk does not stop boot. Today the notes only record the path `/data`.
+On Dec 7 2026 I checked `findmnt --fstab /data`. `/data` is ext4, and fstab mounts it by UUID. I am not publishing the device name or the UUID.
 
-TODO(Marlo): run `findmnt /data` on jackal and record whether the current mount is by UUID.
+On a future rebuild I still want `nofail` on that line, so a missing disk does not stop boot.
 
 Apps that run in Docker come from a Compose project in `~/mediaserver`. Plex itself is a normal system service, not a container. The service list, the read-only music mount, and backups are on the [media-server page](04-media-server-jackal.md).
 

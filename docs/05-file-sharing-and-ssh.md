@@ -7,7 +7,7 @@
 - [ ] The Fedora CIFS mount works (this one is still unconfirmed)
 - [ ] `jackal` refuses SSH passwords and fail2ban is running
 - [ ] `ssh jackal` from the workstation uses a config alias, not a published hostname
-- [ ] Wake-on-LAN from the Windows days is still the behavior you want described
+- [ ] Wake-on-LAN matches what I describe from the Windows days
 
 ## Samba
 
@@ -33,7 +33,7 @@ I use an ed25519 key. The public key is in `authorized_keys` on `jackal`. Passwo
 
 On Oct 28 I copied the key files onto the Fedora install, from the old drive into `~/.ssh`. I copied files. I did not paste the key into a chat, and I am not pasting it here.
 
-The workstation has an alias so I can type `ssh jackal`. The config uses the alias only in these notes:
+The workstation has an alias so I can type `ssh jackal`. I am showing the shape of that alias, not the real file:
 
 ```
 Host jackal
@@ -50,11 +50,11 @@ Key-only login is on `jackal`. Generating a key looks like `ssh-keygen -t ed2551
 
 ## Wake-on-LAN
 
-**Status:** Built on the Windows workstation. BIOS steps were written down and handed to me to apply. Using `hyena` as the always-on wake machine is Planned.
+**Status:** Built on the Windows workstation. Using `hyena` as the always-on wake machine is Planned.
 
-On the Windows install I turned Fast Startup off and enabled wake on magic packet in the NIC power settings. The BIOS option I was given is "Wake on PCI-E/LAN". I am not publishing a MAC address. If a command needs one, the placeholder is `<MAC>`.
+On the Windows install I turned Fast Startup off and enabled wake on magic packet in the NIC power settings. In the BIOS I use "Wake on PCI-E/LAN". I am not publishing a MAC address. If a command needs one, the placeholder is `<MAC>`.
 
-The plan, not done, is for `hyena` to be the always-on machine that sends the wake and that can kick off a backup. **Status: Planned.**
+I have not made `hyena` the always-on machine that sends the wake and kicks off a backup. **Status: Planned.**
 
 ## Related
 

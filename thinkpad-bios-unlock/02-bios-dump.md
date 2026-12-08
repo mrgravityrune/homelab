@@ -20,7 +20,7 @@ A triple-matched dump proves a clean read (solid clip contact). Keeping the orig
 
 ## What I Learned
 - Three reads + matching sha256 is the real test of clip contact — a single read can look fine but be corrupt.
-- Keep a second named backup of the original so a stray `-r` can't overwrite your only copy.
+- I keep a second named backup of the original so a stray `-r` cannot overwrite my only copy.
 
 ## Problems Encountered
 - **"Couldn't open device 1a86:5512 / Programmer initialization failed"** — USB access issue; the programmer wasn't enumerating. Fixed by trying different USB ports until it appeared in `lsusb`.

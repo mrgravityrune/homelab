@@ -26,13 +26,13 @@ fail2ban banned the client address after several failed authentication attempts.
 sudo fail2ban-client unban --all
 ```
 
-Unbanning the one address is enough if you know which one. I am not publishing that address. Then confirm SSH is running and, if ufw is active, that port 22 is allowed:
+Unbanning the one address is enough when I know which one. I am not publishing that address. Then I confirm SSH is running and, if ufw is active, that port 22 is allowed:
 
 ```bash
 systemctl status ssh
 ```
 
-Fix the credentials before the next retry, or the ban comes back.
+I fix the credentials before the next retry, or the ban comes back.
 
 ## Lesson
 

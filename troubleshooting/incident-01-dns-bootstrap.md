@@ -20,7 +20,7 @@ I am describing it as a bootstrap resolver reachable only through a VPN tunnel. 
 
 ## Fix
 
-I replaced the bootstrap and fallback with public resolvers that are reachable without a VPN. I also added a second AdGuard Home instance on `jackal` (media-server) as backup DNS, so one failure does not take name resolution down for the house. The exact addresses from that day are not in these notes.
+I replaced the bootstrap and fallback with public resolvers that are reachable without a VPN. I also added a second AdGuard Home instance on `jackal` (media-server) as backup DNS, so one failure does not take name resolution down for the house. I do not have the exact addresses from that day written down.
 
 The rebuild plan, which is not what I am claiming I set during this outage, uses Quad9 `9.9.9.9` and fallback `149.112.112.112`. Those addresses are written as planned values in [network and DNS](../docs/02-network-and-dns.md).
 

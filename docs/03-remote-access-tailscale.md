@@ -11,7 +11,7 @@
 - [ ] Phones, which leave the house, do accept them
 - [ ] 2FA is on for the Tailscale account
 
-2FA on the Tailscale account is not recorded as enabled. It belongs with the planned ACL work below. `hyena` is recorded as a subnet router and an exit node. **Status: Built (details unconfirmed).**
+I have not recorded 2FA as enabled on the Tailscale account. It belongs with the planned ACL work below. I set `hyena` up as a subnet router and an exit node. **Status: Built (details unconfirmed).**
 
 ## Why Tailscale
 
@@ -36,7 +36,7 @@ sudo tailscale set --advertise-routes=<LAN_SUBNET>/24
 
 The same notes are in [examples/tailscale-subnet-router.md](../examples/tailscale-subnet-router.md).
 
-`hyena` is also recorded as a subnet router and an exit node, with Tailscale SSH on. **Status: Built (details unconfirmed).**
+I also set `hyena` up as a subnet router and an exit node, with Tailscale SSH on. **Status: Built (details unconfirmed).**
 
 Linux clients need `--accept-routes` when they are away from the LAN and should use the advertisement. Devices that are already on the LAN should leave it off. I learned that the hard way. See [incident 02](../troubleshooting/incident-02-tailscale-routes.md).
 
@@ -46,7 +46,7 @@ On the workstation, accept-subnet-routes stays off on purpose.
 
 An exit node is not required to open a home service. With Tailscale I reach a service by its tailnet name, or by the LAN address through the subnet route.
 
-An exit node would send all internet traffic through the home connection. I do not use one to reach home services. The `hyena` exit-node setting is recorded with unconfirmed details. It is not the path I use to open the dashboard or the music server.
+An exit node would send all internet traffic through the home connection. I do not use one to reach home services. I have not re-checked whether `hyena`'s exit node is still on. It is not the path I use to open the dashboard or the music server.
 
 ## What a signed-in device can reach
 

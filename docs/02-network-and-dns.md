@@ -46,7 +46,7 @@ The full illustrative snippet is [examples/compose.example.yml](../examples/comp
 
 **Status of the specific addresses below:** Planned for the rebuild. Not a description of the live config.
 
-During the outage in [incident 01](../troubleshooting/incident-01-dns-bootstrap.md) I changed the live bootstrap DNS. I do not have the exact addresses from that day in these notes.
+During the outage in [incident 01](../troubleshooting/incident-01-dns-bootstrap.md) I changed the live bootstrap DNS. I do not have the exact addresses from that day written down.
 
 The rebuild plan lists public, always-reachable bootstrap DNS. The values I wrote down for that plan are Quad9 `9.9.9.9` and fallback `149.112.112.112`, plus DNS-over-HTTPS upstreams. I am not naming a VPN provider as an upstream.
 

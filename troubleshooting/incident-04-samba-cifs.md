@@ -25,26 +25,26 @@ Three small mistakes stacked:
 
 ## Fix
 
-On the server, create the Samba user and password:
+On the server I created the Samba user and password:
 
 ```bash
 sudo smbpasswd -a <USER>
 ```
 
-Put the login in a root-only credential file and `chmod 600` it. The file is not committed. See [examples/fstab-cifs.example](../examples/fstab-cifs.example).
+I put the login in a root-only credential file and `chmod 600` it. The file is not committed. See [examples/fstab-cifs.example](../examples/fstab-cifs.example).
 
-Delete the duplicate fstab line. Leave the SSH session before testing the mount on the workstation:
+I deleted the duplicate fstab line. I left the SSH session before testing the mount on the workstation:
 
 ```bash
 exit
 sudo systemctl daemon-reload && sudo mount -a
 ```
 
-No note shows a successful mount after these fixes.
+I do not have a successful mount written down after these fixes.
 
 ## Lesson
 
-SMB has its own password database. Check which machine your prompt is on. Test with `mount -a` before rebooting.
+SMB has its own password database. I check which machine my prompt is on. I test with `mount -a` before I reboot.
 
 ## Same-day side note
 

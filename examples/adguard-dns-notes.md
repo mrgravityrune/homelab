@@ -27,4 +27,4 @@ For the rebuild I wrote down:
 - Fallback `149.112.112.112`
 - DNS-over-HTTPS upstreams (public resolvers only; I am not naming a VPN provider here)
 
-Those are the values I want to standardize on. Incident 01 changed the live bootstrap earlier, and I do not have that day's exact addresses in these notes.
+Those are the values I want to standardize on. Incident 01 changed the live bootstrap earlier, and I do not have that day's exact addresses written down.

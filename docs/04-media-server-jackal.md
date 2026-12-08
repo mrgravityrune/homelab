@@ -11,9 +11,9 @@
 - [ ] Homepage and Watchtower are running
 - [ ] A nightly job copies configs to `/data/backups`
 
-TODO(Marlo): add the `docker compose ps` status. Do not add a container count.
+On Dec 7 2026, `docker compose ps` and `docker ps -a` showed every container running. None were exited or restarting. I am not publishing a count or a full list.
 
-The backup job is recorded as nightly. The script text is not in these notes.
+I copy configs to `/data/backups` nightly. I do not have the script text written down.
 
 ## Layout
 

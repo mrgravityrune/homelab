@@ -6,7 +6,7 @@
 
 - [ ] The switch is an HP 1810-24G (J9803A)
 - [ ] Firmware still shows PL.1.5
-- [ ] You set an admin password of at least 8 characters and saved the configuration
+- [ ] I set an admin password of at least 8 characters and saved the configuration
 - [ ] There is exactly one cable from the switch to the router
 - [ ] The management address is a reserved address on `<LAN_SUBNET>`, not the factory address
 

@@ -4,7 +4,7 @@
 
 ## Verification
 
-- [ ] The disk-space numbers match what you remember (13.8 GB free of 465 GB)
+- [ ] C: was 13.8 GB free of 465 GB
 - [ ] Controlled Folder Access stayed on
 - [ ] Fedora Workstation is the daily OS as of Oct 28 2026
 - [ ] The old Windows disks are mounted by label with `nofail`
@@ -44,9 +44,9 @@ What I did:
 
 The shell on this Fedora install is fish. `jackal` uses zsh. Mixing those up caused a bad afternoon. See [incident 04](../troubleshooting/incident-04-samba-cifs.md).
 
-### A precaution I was given the same day
+### A precaution from the same day
 
-If Windows was hibernated, or Fast Startup is on, mount its NTFS volume read-only. Shut Windows down fully (Shift + Shut Down) before writing to that volume from Linux. I am recording that as a precaution from the migration day, not as a crash I am claiming happened.
+If Windows was hibernated, or Fast Startup is on, I mount its NTFS volume read-only. I shut Windows down fully (Shift + Shut Down) before I write to that volume from Linux. This is a precaution from the migration day, not a crash I am claiming happened.
 
 Two data drives also reported that the block device could not be opened, because the desktop had already mounted them. After a reboot they mount at the paths in `fstab`. That note sits inside incident 04.
 

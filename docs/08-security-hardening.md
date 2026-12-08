@@ -36,17 +36,17 @@ The illustrative compose file calls this out: [examples/compose.example.yml](../
 
 ## Planned firewall rules
 
-**Status: Planned.** I was given these commands between Nov 7 and Nov 9. I am not saying they are enabled.
+**Status: Planned.** I wrote these commands down between Nov 7 and Nov 9. I have not enabled them.
 
 Fedora on `control` already uses firewalld because that is the default. A written policy for it is still planned.
 
-ufw on the Ubuntu and Debian hosts, before anyone runs `ufw enable`:
+ufw on the Ubuntu and Debian hosts, before I run `ufw enable`:
 
 ```bash
 sudo ufw default deny incoming && sudo ufw default allow outgoing
 sudo ufw allow in on tailscale0 to any port 22 proto tcp   # SSH only, over the tailnet
 sudo ufw allow 41641/udp                                   # direct Tailscale connections
-# add these BEFORE `ufw enable` or you lock yourself out of remote SSH
+# add these BEFORE `ufw enable` or I lock myself out of remote SSH
 ```
 
 The same block, with the warning repeated, is in [examples/ufw-notes.md](../examples/ufw-notes.md).
