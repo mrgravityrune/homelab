@@ -9,7 +9,7 @@ An earlier template of this repository's README described a Wazuh manager on `ja
 - [ ] Still not installed
 - [ ] Hyena's size is written down before any install decision
 
-Hyena's CPU, RAM, and disk are not written down. That measurement is on the [hosts page](01-overview-and-hosts.md). Wazuh stays Planned until a manager host is chosen.
+Hyena's CPU, RAM, and disk are not written down. Wazuh stays Planned until a manager host is chosen.
 
 ## The question
 

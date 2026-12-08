@@ -14,8 +14,6 @@ Tick these after you check them yourself. The tags in the sections are the evide
 - [ ] `coyote` is the ThinkPad on EndeavourOS (Arch-based) with a Kali VM
 - [ ] The SSH and remote-desktop notes match how you actually log in
 
-TODO(Marlo): add hyena's CPU, RAM, and disk. They were never written down. On hyena: `nproc && free -h && df -h /`.
-
 The workstation hostname in this repo is `control`. Linux account names are not published.
 
 ## dns-primary / `hyena`
