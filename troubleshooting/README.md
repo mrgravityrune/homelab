@@ -11,13 +11,13 @@ Dates are 2026.
 | 03 | Oct 26 | Built | SSH to the server refused | [fail2ban](incident-03-fail2ban-ssh.md) |
 | 04 | Oct 28 | Built (mount unconfirmed) | Fedora could not mount the Samba share | [Samba / CIFS](incident-04-samba-cifs.md) |
 | 05 | Nov 6 to 7 | Built | Switch web page would not open | [HP 1810](incident-05-hp1810-unreachable.md) |
-| 06 | Nov 3 | Built | Manual install would not boot | [security-lab](../_staging/security-lab/troubleshooting/incident-06-install-would-not-boot.md) |
-| 07 | Nov 3 | Built | Wi-Fi up, names did not resolve | [security-lab](../_staging/security-lab/troubleshooting/incident-07-wifi-no-dns.md) |
-| 08 | Nov 7 | Resolved Dec 7 | libvirt NAT network would not start | [security-lab](../_staging/security-lab/troubleshooting/incident-08-libvirt-nat.md) |
-| 09 | Nov 4 | Built | `dd` of the install USB failed twice | [security-lab](../_staging/security-lab/troubleshooting/incident-09-dd-usb.md) |
-| 10 | Dec 7 | Resolved | `tailscaled` crash loop, no backend | [security-lab](../_staging/security-lab/troubleshooting/incident-10-tailscaled-no-backend.md) |
+| 06 | Nov 3 | Built | Manual install would not boot | [security-lab](https://github.com/mrgravityrune/security-lab/blob/main/troubleshooting/incident-06-install-would-not-boot.md) |
+| 07 | Nov 3 | Built | Wi-Fi up, names did not resolve | [security-lab](https://github.com/mrgravityrune/security-lab/blob/main/troubleshooting/incident-07-wifi-no-dns.md) |
+| 08 | Nov 7 | Resolved Dec 7 | libvirt NAT network would not start | [security-lab](https://github.com/mrgravityrune/security-lab/blob/main/troubleshooting/incident-08-libvirt-nat.md) |
+| 09 | Nov 4 | Built | `dd` of the install USB failed twice | [security-lab](https://github.com/mrgravityrune/security-lab/blob/main/troubleshooting/incident-09-dd-usb.md) |
+| 10 | Dec 7 | Resolved | `tailscaled` crash loop, no backend | [security-lab](https://github.com/mrgravityrune/security-lab/blob/main/troubleshooting/incident-10-tailscaled-no-backend.md) |
 
-Incidents 06 to 10 are in [`_staging/security-lab/`](../_staging/security-lab/README.md) until that tree is on <https://github.com/mrgravityrune/security-lab>.
+Incidents 06 to 10 are in [security-lab](https://github.com/mrgravityrune/security-lab/blob/main/README.md).
 
 ## Firmware incidents
 

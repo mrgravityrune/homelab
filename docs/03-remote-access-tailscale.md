@@ -56,7 +56,7 @@ Any device on the tailnet can reach the whole advertised LAN. That is the trade-
 
 Remote Desktop goes over Tailscale only. I do not port-forward RDP.
 
-SSH from my phone uses Termius. I was setting that up on Oct 31. On `coyote`, `sshd` and `tailscaled` were active on Dec 7 2026. **Status: Built.** See [security-lab](../_staging/security-lab/host/02-remote-access.md). That afternoon `tailscaled` crash-looped until a reboot: [incident 10](../_staging/security-lab/troubleshooting/incident-10-tailscaled-no-backend.md).
+SSH from my phone uses Termius. I was setting that up on Oct 31. On `coyote`, `sshd` and `tailscaled` were active on Dec 7 2026. **Status: Built.** See [security-lab](https://github.com/mrgravityrune/security-lab/blob/main/host/02-remote-access.md). That afternoon `tailscaled` crash-looped until a reboot: [incident 10](https://github.com/mrgravityrune/security-lab/blob/main/troubleshooting/incident-10-tailscaled-no-backend.md).
 
 Taildrop can move a file between my own devices on the tailnet. I do not have a routine written down for it.
 

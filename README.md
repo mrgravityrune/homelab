@@ -27,7 +27,7 @@ I use these words as written. A Planned item is not running.
 
 Hostnames are lab nicknames. I do not publish Linux account names. This PC's hostname is `control`.
 
-Coyote's notes are in [`_staging/security-lab/`](_staging/security-lab/README.md) until they are published at <https://github.com/mrgravityrune/security-lab>.
+Coyote's notes are in [security-lab](https://github.com/mrgravityrune/security-lab/blob/main/README.md).
 
 ## Network
 
@@ -106,7 +106,7 @@ Phones are meant to reach home through Tailscale subnet routes on `jackal` and `
 | [Troubleshooting](troubleshooting/README.md) | Incidents |
 | [Examples](examples/compose.example.yml) | Sanitised snippets |
 | [BIOS unlock](thinkpad-bios-unlock/README.md) | T470 supervisor password removal |
-| [Pentest laptop](_staging/security-lab/README.md) | EndeavourOS (Arch-based) and the Kali VM, staged for `mrgravityrune/security-lab` |
+| [Pentest laptop](https://github.com/mrgravityrune/security-lab/blob/main/README.md) | EndeavourOS (Arch-based) and the Kali VM |
 
 ## Security note
 
