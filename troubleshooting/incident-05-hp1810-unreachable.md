@@ -10,7 +10,7 @@ The browser opened a different device's login page. Devices behind the switch lo
 
 ## Diagnosis
 
-The address I tried first, `192.168.1.1`, was a guess, and some other device answered it. I checked the home router's address. It is on a different subnet, which I am not publishing. I looked up HP's manual. Then I checked the NIC (`ip -br addr`) and used `ping`.
+The address I tried first, `192.168.1.1`, was a guess, and some other device answered it. I checked the home router's address. It is on a different subnet. I looked up HP's manual. Then I checked the NIC (`ip -br addr`) and used `ping`.
 
 ## Root cause
 

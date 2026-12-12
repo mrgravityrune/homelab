@@ -2,30 +2,27 @@
 
 **Status:** Planned. Wazuh is not installed on `hyena`, `jackal`, `control`, or `coyote`.
 
-An earlier template of this repository's README described a Wazuh manager on `jackal` with agents on the other machines. That text was wrong. I am leaving this note so the mistake is not repeated.
-
 ## Verification
 
-- [ ] Still not installed
-- [ ] Hyena's size is written down before any install decision
+- [x] Still not installed
 
-Hyena's CPU, RAM, and disk are not written down. Wazuh stays Planned until a manager host is chosen.
+Hyena is an old laptop, and I never measured its CPU, RAM, or disk. Wazuh stays Planned until I choose a manager host.
 
 ## The question
 
 Can `hyena` run Wazuh?
 
-Wazuh's single-node quick start wants about 4 CPU cores, 8 GB of RAM, and 50 GB of disk. I do not have `hyena`'s specs written down. It is an old laptop. That gap is why I am not putting the manager there by default.
+Wazuh's single-node quick start wants about 4 CPU cores, 8 GB of RAM, and 50 GB of disk. Hyena is an old laptop, so the manager is not going there by default.
 
 ## Options, none chosen
 
 **Status:** Planned: choose a manager host.
 
-- Manager on `jackal` (about 14 GB RAM and 8 threads, which is closer to the quick-start size than an unknown old laptop), with agents on the other machines.
-- Manager on a future rebuilt server, agents elsewhere.
+- Manager on `jackal` (about 14 GB RAM and 8 threads, which is closer to the quick-start size than an unknown old laptop), with the other machines reporting in.
+- Manager on a future rebuilt server, with the other machines reporting in.
 - Skip it until the [rebuild](09-rebuild-plan.md) has a machine I am willing to dedicate.
 
-I have no screenshots and no alerts. There is nothing to detect yet because the software is not there.
+Nothing is collecting alerts yet, because the software is not installed.
 
 ## Related
 

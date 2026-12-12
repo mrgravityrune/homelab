@@ -20,4 +20,4 @@ I bought this ThinkPad T470 used on eBay. It arrived factory-reset to Windows 10
 - Host machine: `control`, my Fedora workstation, flashrom 1.6.0
 
 ## Disclaimer
-This was a laptop I bought. Someone with physical access to the chip can work around a firmware password. That is the limit of this project. Full-disk encryption is what protects the data if the machine is lost. I am not describing how to unlock a machine that is not yours.
+This was a laptop I bought. Someone with physical access to the chip can work around a firmware password. Full-disk encryption is what protects the data if the machine is lost.

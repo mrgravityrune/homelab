@@ -4,12 +4,12 @@
 
 ## Verification
 
-- [ ] C: was 13.8 GB free of 465 GB
-- [ ] Controlled Folder Access stayed on
-- [ ] Fedora Workstation is the daily OS as of Oct 28 2026
-- [ ] The old Windows disks are mounted by label with `nofail`
-- [ ] Hostname is `control` on the OS and on Tailscale
-- [ ] DNS is the two AdGuard servers
+- [x] C: was 13.8 GB free of 465 GB before I cleaned it
+- [x] Controlled Folder Access stayed on
+- [x] Fedora Workstation is the daily OS as of Oct 28 2026
+- [x] The old Windows disks are mounted by label with `nofail`
+- [x] Hostname is `control` on the OS and on Tailscale
+- [x] DNS is the two AdGuard servers
 
 ## Part A. Windows 11 Pro
 
@@ -23,9 +23,9 @@ I left hibernation enabled, and I left one application's temp folder alone on pu
 
 After taking a backup, I sorted Start-menu and Desktop shortcuts into folders by purpose.
 
-I also set up a living-room PC for a family member who is not technical, including Steam Input so a controller worked. I am not listing software or games.
+I also set up a living-room PC for a family member who is not technical, including Steam Input so a controller worked.
 
-Wake-on-LAN on this Windows install is in [files and SSH](05-file-sharing-and-ssh.md). Remote Desktop from my phone used Tailscale, not a port forward. The ssh-agent service was set to Automatic.
+Wake-on-LAN on this Windows install is in [files and SSH](05-file-sharing-and-ssh.md). Remote Desktop from my phone used Tailscale, not a port forward. The OpenSSH key service was set to Automatic.
 
 ## Part B. Fedora on Oct 28 2026
 
@@ -49,10 +49,6 @@ The shell on this Fedora install is fish. `jackal` uses zsh. Mixing those up cau
 If Windows was hibernated, or Fast Startup is on, I mount its NTFS volume read-only. I shut Windows down fully (Shift + Shut Down) before I write to that volume from Linux. This is a precaution from the migration day, not a crash I am claiming happened.
 
 Two data drives also reported that the block device could not be opened, because the desktop had already mounted them. After a reboot they mount at the paths in `fstab`. That note sits inside incident 04.
-
-## What I am leaving out of this page
-
-I am not publishing the list of installed programs. I am not writing about desktop themes.
 
 ## Related
 

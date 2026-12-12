@@ -21,4 +21,4 @@ sudo tailscale set --accept-routes
 
 On a machine that is already on the LAN, I leave accept-routes off. Accepting the route sent local traffic into Tailscale. See [incident 02](../troubleshooting/incident-02-tailscale-routes.md).
 
-I set `hyena` up as a subnet router and an exit node. **Status: Built (details unconfirmed).** I do not use an exit node to reach home services. An exit node would send all internet traffic through the house. I have not re-checked route approval in the admin console. I do not publish tailnet names or device lists.
+I set `hyena` up as a subnet router and an exit node. **Status: Built (details unconfirmed).** I do not use an exit node to reach home services. An exit node would send all internet traffic through the house. I have not re-checked route approval in the admin console.

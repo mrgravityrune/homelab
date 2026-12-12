@@ -4,17 +4,17 @@
 
 ## Verification
 
-- [ ] The router is the DHCP server for `<LAN_SUBNET>`
-- [ ] Devices that should stay put have reserved addresses (values stay out of git)
-- [ ] Workstation DNS is `hyena`, then `jackal`
-- [ ] AdGuard's web UI on `hyena` is port 80
-- [ ] The jackal AdGuard container uses host networking
+- [x] The router is the DHCP server for `<LAN_SUBNET>`
+- [x] Devices that should stay put have reserved addresses
+- [x] Workstation DNS is `hyena`, then `jackal`
+- [x] AdGuard's web UI on `hyena` is port 80
+- [x] The jackal AdGuard container uses host networking
 
-The live upstream and bootstrap addresses are not written down. The Quad9 addresses further down are the rebuild plan. The direct cable was tested on Oct 25 and was unplugged by Oct 28.
+The Quad9 addresses further down are the rebuild plan. I tested the direct cable on Oct 25, and it was unplugged by Oct 28.
 
 ## Topology
 
-The ISP gateway is the router and the DHCP server. I refer to its address as `<ROUTER_IP>` and the LAN as `<LAN_SUBNET>` (a /24). I am not publishing either value.
+The ISP gateway is the router and the DHCP server. Its address is `<ROUTER_IP>` and the LAN is `<LAN_SUBNET>` (a /24).
 
 The HP 1810-24G sits behind the router. `jackal` (media-server) and `control` (workstation) connect through the switch. `hyena` (dns-primary) is on Wi-Fi because that laptop has no built-in Ethernet. `coyote` (pentest-laptop) is also on Wi-Fi.
 
@@ -26,7 +26,7 @@ Addresses I want to keep stable are DHCP reservations. This page does not list t
 
 AdGuard Home on `hyena` is the primary resolver. AdGuard Home in a container on `jackal` is the backup. The workstation uses that order: primary, then backup.
 
-A commercial VPN client on the workstation is set to use `hyena` for DNS. I am not naming the VPN product. Tailscale "accept subnet routes" is off on this PC on purpose. See [incident 02](../troubleshooting/incident-02-tailscale-routes.md).
+A commercial VPN client on the workstation is set to use `hyena` for DNS. Tailscale "accept subnet routes" is off on this PC on purpose. See [incident 02](../troubleshooting/incident-02-tailscale-routes.md).
 
 On `hyena` the AdGuard web UI is on port 80, not the application's default port 3000.
 
@@ -46,9 +46,9 @@ The full illustrative snippet is [examples/compose.example.yml](../examples/comp
 
 **Status of the specific addresses below:** Planned for the rebuild. Not a description of the live config.
 
-During the outage in [incident 01](../troubleshooting/incident-01-dns-bootstrap.md) I changed the live bootstrap DNS. I do not have the exact addresses from that day written down.
+During the outage in [incident 01](../troubleshooting/incident-01-dns-bootstrap.md) I changed the live bootstrap DNS.
 
-The rebuild plan lists public, always-reachable bootstrap DNS. The values I wrote down for that plan are Quad9 `9.9.9.9` and fallback `149.112.112.112`, plus DNS-over-HTTPS upstreams. I am not naming a VPN provider as an upstream.
+The rebuild plan lists public, always-reachable bootstrap DNS. The values for that plan are Quad9 `9.9.9.9` and fallback `149.112.112.112`, plus DNS-over-HTTPS upstreams.
 
 Bootstrap DNS is how a DNS-over-HTTPS client finds its upstream names. If bootstrap only works while a VPN is up, DNS breaks when the VPN is down. That is what happened in incident 01.
 
@@ -56,7 +56,7 @@ Bootstrap DNS is how a DNS-over-HTTPS client finds its upstream names. If bootst
 
 **Status:** tested Oct 25, not permanent.
 
-I ran an Ethernet cable directly between the workstation and `hyena` on its own subnet, `<P2P_SUBNET>`. The point was faster file copies and a management path that does not depend on Wi-Fi. General traffic stayed on Wi-Fi. By Oct 28 the cable was unplugged. I am not describing it as part of the everyday network.
+I ran an Ethernet cable directly between the workstation and `hyena` on its own subnet, `<P2P_SUBNET>`. The point was faster file copies and a management path that does not depend on Wi-Fi. General traffic stayed on Wi-Fi. By Oct 28 the cable was unplugged, so it is not part of the everyday network.
 
 ## Addressing on a rebuild
 

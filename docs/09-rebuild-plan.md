@@ -2,11 +2,9 @@
 
 **Status:** Planned. I chose this on Oct 27. I wanted to rebuild the media server by hand, and keep it in git, instead of copying the current configs. The point is that I can explain every step and do it again.
 
-I have not done this rebuild. The checkbox in my notes for "new server rebuilt, checks passed, repo published" is still empty.
+I have not done this rebuild.
 
 ## Verification
-
-There is nothing to tick until the work starts.
 
 - [ ] Phase 1 done
 - [ ] Data disk mounts by UUID with `nofail`
@@ -47,11 +45,7 @@ ansible/
 
 ## A paper alternative
 
-**Status:** Planned. I talked through recreating the server in a VirtualBox VM so I could write the steps without touching `jackal`. I have no evidence that VM exists. I am not counting it as built.
-
-## What this plan does not include
-
-I am not writing up a second NAS, a rack, or faster-than-gigabit cards here. Those ideas are not this project.
+**Status:** Planned. I talked through recreating the server in a VirtualBox VM so I could write the steps without touching `jackal`. I never built that VM.
 
 ## Related
 

@@ -40,7 +40,7 @@ exit
 sudo systemctl daemon-reload && sudo mount -a
 ```
 
-I do not have a successful mount written down after these fixes.
+I have not confirmed the Fedora mount came up after these fixes.
 
 ## Lesson
 

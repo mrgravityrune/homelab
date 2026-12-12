@@ -1,4 +1,4 @@
-# Tools & Programs Used
+# Tools I used
 
 | Tool | Purpose |
 |------|---------|

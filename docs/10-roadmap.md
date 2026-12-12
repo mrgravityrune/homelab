@@ -4,10 +4,6 @@
 
 Security+ study has started in a small way (practice questions and acronym flashcards, Oct 29 to Nov 2 2026). That does not check the certification box. I hold no certifications, and I have no exam date.
 
-## Verification
-
-- [ ] I have re-read this list and it still matches what I intend to do next
-
 ## Checklist
 
 - [ ] Wazuh, after the [feasibility note](11-wazuh-feasibility.md). Not installed anywhere today.

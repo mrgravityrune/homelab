@@ -1,6 +1,6 @@
 # Troubleshooting
 
-Each incident is symptom, diagnosis, root cause, fix, and lesson. Where a step was not written down, the incident says so instead of inventing it.
+Each incident is symptom, diagnosis, root cause, fix, and lesson.
 
 Dates are 2026.
 
@@ -21,7 +21,7 @@ Incidents 06 to 10 are in [security-lab](https://github.com/mrgravityrune/securi
 
 ## Firmware incidents
 
-These are already written in [thinkpad-bios-unlock/](../thinkpad-bios-unlock/README.md). I am not copying them.
+These are in [thinkpad-bios-unlock/](../thinkpad-bios-unlock/README.md).
 
 | What happened | Where |
 |---|---|

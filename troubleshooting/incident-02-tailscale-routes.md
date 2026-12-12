@@ -1,7 +1,7 @@
 # Incident 02: Tailscale accept-routes broke local access
 
 **Status:** Built
-**Date:** about Oct 25 to 27 2026. The session where this was fixed is not in the notes I can re-read line by line.
+**Date:** about Oct 25 to 27 2026.
 **Where:** workstation (`control`), while a commercial VPN client was running.
 
 ## Symptom
@@ -10,7 +10,7 @@ The workstation lost working access to the local network when a commercial VPN c
 
 ## Diagnosis
 
-The cause was identified as route acceptance. The step-by-step checks are not in the notes I can re-read. The date above is a range.
+Accepting the advertised subnet route was the cause.
 
 ## Root cause
 

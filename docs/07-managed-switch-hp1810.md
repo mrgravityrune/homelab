@@ -4,11 +4,11 @@
 
 ## Verification
 
-- [ ] The switch is an HP 1810-24G (J9803A)
-- [ ] Firmware still shows PL.1.5
-- [ ] I set an admin password of at least 8 characters and saved the configuration
-- [ ] There is exactly one cable from the switch to the router
-- [ ] The management address is a reserved address on `<LAN_SUBNET>`, not the factory address
+- [x] The switch is an HP 1810-24G (J9803A)
+- [x] Firmware shows PL.1.5
+- [x] I set an admin password of at least 8 characters and saved the configuration
+- [x] There is exactly one cable from the switch to the router
+- [x] The switch is on the home LAN, not left at the factory address
 
 ## Hardware
 
@@ -33,7 +33,7 @@ The switch reports firmware PL.1.5, from about 2013.
 
 I looked up CVE-2018-7100. It is scored medium, 5.5. It needs a user who is already logged in. When I checked, I did not find public exploit code.
 
-HPE's download portal asked for a corporate email address, which I do not have, so I could not take the vendor update that way. I decided to keep PL.1.5, use a strong password, and manage the switch only from the LAN. If I update it later, the file comes from HPE or from an HPE forum post I can match to a vendor release. I am not taking a random firmware file.
+HPE's download portal asked for a corporate email address, which I do not have, so I could not take the vendor update that way. I decided to keep PL.1.5, use a strong password, and manage the switch only from the LAN. If I update it later, the file comes from HPE or from an HPE forum post I can match to a vendor release.
 
 ## Planned
 

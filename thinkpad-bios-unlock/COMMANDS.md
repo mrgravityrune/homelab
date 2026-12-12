@@ -1,4 +1,4 @@
-# Command Reference (by phase)
+# Commands I used
 
 ## Phase 1 — CH341A mod
 _No shell commands; hardware jumper + multimeter check (~3.3V)._
@@ -39,7 +39,7 @@ sudo flashrom -p ch341a_spi -c "W25Q128.V" -w t470_Orig_PATCHED.bin
 ```
 sudo flashrom -p ch341a_spi -c "W25Q128.V" -w dump1.bin
 # boot -> "Bad CRC" -> enter ThinkPad Setup -> F9 load defaults -> F10 save & exit
-# confirm no supervisor password prompt
+# confirm the supervisor password question is gone
 ```
 
 ## Troubleshooting commands used

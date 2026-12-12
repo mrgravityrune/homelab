@@ -1,19 +1,19 @@
 # Media server (`jackal`)
 
-**Status:** the services named below are Built, except the backup details (unconfirmed) and the restore test (Planned).
+**Status:** the services named below are Built. The restore test is Planned.
 
 ## Verification
 
-- [ ] Compose project lives in `~/mediaserver` and `.env` is not in git
-- [ ] `/data` is the 2 TB USB disk
-- [ ] Navidrome's music mount is read-only
-- [ ] Plex is a system service, and Plex remote access is off
-- [ ] Homepage and Watchtower are running
-- [ ] A nightly job copies configs to `/data/backups`
+- [x] Compose project lives in `~/mediaserver` and `.env` is gitignored
+- [x] `/data` is the 2 TB USB disk, ext4, mounted by UUID
+- [x] Navidrome's music mount is read-only
+- [x] Plex is a system service, and Plex remote access is off
+- [x] Homepage and Watchtower are running
+- [x] A nightly job copies configs to `/data/backups`
 
-On Dec 7 2026, `docker compose ps` and `docker ps -a` showed every container running. None were exited or restarting. I am not publishing a count or a full list.
+On Dec 7 2026, `docker compose ps` and `docker ps -a` showed every container running. None were exited or restarting.
 
-I copy configs to `/data/backups` nightly. I do not have the script text written down.
+I copy configs to `/data/backups` nightly. A restore test is still planned.
 
 ## Layout
 

@@ -1,6 +1,6 @@
 # ufw notes
 
-**Status:** Planned. These commands were written down Nov 7 to Nov 9. I am not saying ufw is enabled with this policy.
+**Status:** Planned. I wrote these commands down Nov 7 to Nov 9. ufw is not enabled with this policy.
 
 `jackal` has ufw installed. That is not the same as a finished default-deny ruleset.
 

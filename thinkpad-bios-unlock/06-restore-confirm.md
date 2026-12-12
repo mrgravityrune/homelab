@@ -1,13 +1,13 @@
 # 6. Restore Original & Confirm SVP Cleared
 
 ## Steps
-1. Flashed my own original BIOS back:
+1. I flashed my own original BIOS back:
    ```
    sudo flashrom -p ch341a_spi -c "W25Q128.V" -w dump1.bin
    ```
-2. Booted — hit "Bad CRC of security block."
-3. Entered ThinkPad Setup, loaded defaults (F9), saved and exited (F10).
-4. Confirmed the supervisor password prompt no longer appears.
+2. I booted and hit "Bad CRC of security block."
+3. I entered ThinkPad Setup, loaded defaults (F9), and saved and exited (F10).
+4. I confirmed the supervisor password question no longer appears.
 
 ## Why
 Restoring `dump1.bin` puts my own serial/UUID/MAC back in place. The SVP-clear is written to the EC, not the BIOS flash file, so it persists even after flashing the original firmware back — which is what demonstrates the unlock actually succeeded.
@@ -18,4 +18,4 @@ Restoring `dump1.bin` puts my own serial/UUID/MAC back in place. The SVP-clear i
 
 ## Problems Encountered
 - "Bad CRC of security block" on first boot after restore — resolved by entering setup and loading defaults.
-- A separate pre-existing "diag mode" black-screen-with-cursor-flash boot behavior appeared (from an earlier session), unrelated to the flash; confirmed 1 beep = healthy POST and the restored dump's sha256 matched the original, so the chip restore was perfect.
+- A separate pre-existing diag-mode boot, a black screen that flashed, showed up from an earlier session. It was unrelated to this flash. One beep was a healthy POST, and the restored dump's sha256 matched the original, so the chip restore was good.

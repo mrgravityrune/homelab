@@ -22,10 +22,10 @@ I use these words as written. A Planned item is not running.
 | dns-primary | `hyena` | Old laptop, headless, lid closed, case removed. No built-in Ethernet. Wi-Fi, plus a USB Ethernet adapter. | Debian | Built |
 | media-server | `jackal` | Small desktop. Intel i7-4770, 8 threads, about 14 GB RAM, about 114 GB system volume (LVM), 2 TB USB drive at `/data`. | Ubuntu | Built |
 | workstation | `control` | Daily PC. MSI B560M PRO-VDH WIFI, Intel CPU (my migration notes say i5-11400F), about 31 GB RAM, NVIDIA RTX 2060 Super. Windows 11 Pro until Oct 28 2026, then Fedora on the same hardware. | Fedora | Built |
-| pentest-laptop | `coyote` | ThinkPad T470. Kaby Lake, Intel HD 620, Intel 8265 Wi-Fi. 4 threads, 7.5 GiB RAM, 232 GB NVMe root (16% used) as of Dec 7 2026. | EndeavourOS (Arch-based), kernel 6.18 LTS. Kali VM `KALI` defined, shut off. | Built (OS). VM shut off. |
+| pentest-laptop | `coyote` | ThinkPad T470. Kaby Lake, Intel HD 620, Intel 8265 Wi-Fi. 4 threads, 7.5 GiB RAM, 232 GB NVMe root (16% used) as of Dec 7 2026. | EndeavourOS (Arch-based), kernel 6.18 LTS. Kali VM `KALI` booted Dec 7. | Built |
 | managed switch | — | HP 1810-24G (J9803A). 24 gigabit ports and 2 SFP, web-managed. | Firmware PL.1.5 | Built |
 
-Hostnames are lab nicknames. I do not publish Linux account names. This PC's hostname is `control`.
+Hostnames are lab nicknames. This PC's hostname is `control`.
 
 Coyote's notes are in [security-lab](https://github.com/mrgravityrune/security-lab/blob/main/README.md).
 
@@ -67,7 +67,7 @@ Phones are meant to reach home through Tailscale subnet routes on `jackal` and `
 - AdGuard Home on `hyena` is primary LAN DNS. The web UI is on port 80.
 - A second AdGuard Home on `jackal` is backup DNS. It is a container with host networking so it can listen on port 53.
 - Tailscale on the servers, the workstation, and my phone. Family members use it to reach the media and music servers from their phones (details unconfirmed). Plex remote access stays off.
-- Docker Compose on `jackal` from `~/mediaserver`. Named services are on the [media-server page](docs/04-media-server-jackal.md). I am not publishing a container count.
+- Docker Compose on `jackal` from `~/mediaserver`. Named services are on the [media-server page](docs/04-media-server-jackal.md).
 - Samba on `jackal`. SSH key-only login and fail2ban on `jackal`.
 - Nightly backups of the compose project and configs to `/data/backups` (details unconfirmed). A restore test is planned, not done.
 - Workstation cleanup on Windows, then a move to Fedora on Oct 28 2026.
@@ -77,7 +77,7 @@ Phones are meant to reach home through Tailscale subnet routes on `jackal` and `
 
 ## In progress
 
-- Kali VM `KALI` on `coyote` under KVM/libvirt. It is defined and was shut off on Dec 7 2026. libvirt's `default` NAT network was active and set to autostart. That network is not an isolated lab. A recorded boot of the VM is still open, and the USB Wi-Fi adapter was not plugged in that day.
+- Kali VM `KALI` on `coyote` under KVM/libvirt. It booted on Dec 7, 2026 at 7:01 PM Pacific with 3 vCPU, 4 GiB RAM, and a virtio NIC on libvirt's default NAT network. Autostart is off. The Ralink RT2870 USB Wi-Fi adapter shows up on the host as `wlan1`. Passing it through to the VM is my next step. Details are in [security-lab](https://github.com/mrgravityrune/security-lab/blob/main/host/03-kvm-kali-vm.md). That network is not an isolated lab.
 
 ## Planned
 
@@ -86,7 +86,7 @@ Phones are meant to reach home through Tailscale subnet routes on `jackal` and `
 - Host firewall rules (ufw default-deny, and a written firewalld policy on Fedora). Fedora already runs firewalld as the default firewall. I have not finished a ruleset.
 - Tailscale ACLs, a lab VLAN, port mirroring, and OPNsense.
 - Monitoring, starting with Uptime Kuma, then Ansible for the rebuild.
-- Wazuh, after a machine is chosen. An earlier template of this README listed Wazuh as a service on `jackal`. That was wrong. It is not installed. See [the feasibility note](docs/11-wazuh-feasibility.md).
+- Wazuh, after I choose a machine. It is not installed. See [the feasibility note](docs/11-wazuh-feasibility.md).
 
 ## Pages
 
@@ -110,6 +110,6 @@ Phones are meant to reach home through Tailscale subnet routes on `jackal` and `
 
 ## Security note
 
-I do not publish real home-LAN addresses, tailnet names, MAC addresses, account names, keys, or passwords. Placeholders look like `<LAN_SUBNET>`. The numeric addresses that do appear are HP's factory default `192.168.2.10`, a temporary address on that same factory subnet, a wrong guess and a typo from switch setup, Quad9's public resolvers in the rebuild plan (`9.9.9.9` and `149.112.112.112`), and localhost `127.0.0.1`.
+Placeholders look like `<LAN_SUBNET>`. The numeric addresses that appear are HP's factory default `192.168.2.10`, a temporary address on that same factory subnet, a wrong guess and a typo from switch setup, Quad9's public resolvers in the rebuild plan (`9.9.9.9` and `149.112.112.112`), and localhost `127.0.0.1`.
 
 Lab nicknames (`hyena`, `jackal`, `control`, `coyote`) are the only hostnames in this repo.

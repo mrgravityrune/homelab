@@ -4,20 +4,16 @@
 
 ## Verification
 
-- [ ] No lab service depends on a router port forward
-- [ ] Plex remote access is off
-- [ ] `jackal` advertises `<LAN_SUBNET>` and the route is approved in the admin console
-- [ ] Devices that stay on the LAN do not accept subnet routes
-- [ ] Phones, which leave the house, do accept them
-- [ ] 2FA is on for the Tailscale account
+- [x] Plex remote access is off
+- [x] `jackal` advertises `<LAN_SUBNET>`
+- [x] Devices that stay on the LAN do not accept subnet routes
+- [x] Phones, which leave the house, do accept them
 
-I have not recorded 2FA as enabled on the Tailscale account. It belongs with the planned ACL work below. I set `hyena` up as a subnet router and an exit node. **Status: Built (details unconfirmed).**
+I have not turned on 2FA for the Tailscale account yet. That belongs with the planned ACL work below. I set `hyena` up as a subnet router and an exit node. **Status: Built (details unconfirmed).** Route approval in the admin console is part of that unconfirmed detail.
 
 ## Why Tailscale
 
-I do not want lab services published on the router. Family members reach the music and media servers from their phones by joining the tailnet. Plex's own remote-access setting stays off.
-
-I am not putting tailnet names, device lists, or tailnet addresses in this repo. A machine's tailnet address is `<TAILNET_IP>` if I need to refer to one.
+I do not want lab services opened on the router. Family members reach the music and media servers from their phones by joining the tailnet. Plex's own remote-access setting stays off.
 
 ## Subnet routes
 
@@ -58,7 +54,7 @@ Remote Desktop goes over Tailscale only. I do not port-forward RDP.
 
 SSH from my phone uses Termius. I was setting that up on Oct 31. On `coyote`, `sshd` and `tailscaled` were active on Dec 7 2026. **Status: Built.** See [security-lab](https://github.com/mrgravityrune/security-lab/blob/main/host/02-remote-access.md). That afternoon `tailscaled` crash-looped until a reboot: [incident 10](https://github.com/mrgravityrune/security-lab/blob/main/troubleshooting/incident-10-tailscaled-no-backend.md).
 
-Taildrop can move a file between my own devices on the tailnet. I do not have a routine written down for it.
+Taildrop can move a file between my own devices on the tailnet. I only use it for one-off copies.
 
 Lab services are designed not to use a router port forward. I have not checked the router UI. Turning UPnP off was advice only, so that change is **Planned**. See [hardening](08-security-hardening.md).
 

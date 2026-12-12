@@ -6,15 +6,11 @@ What I want from the lab: practice Linux administration, DNS filtering, remote a
 
 ## Verification
 
-I re-check these when I look at the lab again. The status tags are how sure I am.
-
-- [ ] `hyena` is headless Debian, lid closed, AdGuard Home on port 80, Wi-Fi plus a USB Ethernet adapter
-- [ ] `jackal` matches the hardware and services on this page
-- [ ] `control` is the Fedora workstation, migrated Oct 28 2026
-- [ ] `coyote` is the ThinkPad on EndeavourOS (Arch-based) with a Kali VM
-- [ ] SSH and remote desktop match how I actually log in
-
-The workstation hostname in this repo is `control`. Linux account names are not published.
+- [x] `hyena` is headless Debian, lid closed, AdGuard Home on port 80, Wi-Fi plus a USB Ethernet adapter
+- [x] `jackal` matches the hardware and services on this page
+- [x] `control` is the Fedora workstation, migrated Oct 28 2026
+- [x] `coyote` is the ThinkPad on EndeavourOS (Arch-based), and `KALI` booted on Dec 7 2026
+- [x] I reach `jackal` by SSH and remote desktop, and `hyena` by SSH
 
 ## dns-primary / `hyena`
 
@@ -47,7 +43,7 @@ A small Ubuntu desktop, micro-ATX.
 | Desktop | Cinnamon installed alongside the default install |
 | Remote desktop | Enabled. SSH is how I usually log in |
 
-On Dec 7 2026 I checked `findmnt --fstab /data`. `/data` is ext4, and fstab mounts it by UUID. I am not publishing the device name or the UUID.
+On Dec 7 2026 I checked `findmnt --fstab /data`. `/data` is ext4, and fstab mounts it by UUID.
 
 On a future rebuild I still want `nofail` on that line, so a missing disk does not stop boot.
 
@@ -77,15 +73,15 @@ DNS on this PC points at `hyena` first and `jackal` second. The move from Window
 
 ## pentest-laptop / `coyote`
 
-**Status:** In progress for the lab VM. The OS install is Built.
+**Status:** Built.
 
 A used ThinkPad T470. CPU generation is Kaby Lake, graphics are Intel HD 620, Wi-Fi is an Intel 8265. Checked Dec 7 2026: 4 CPU threads, 7.5 GiB RAM, 232 GB NVMe root with 16% used, running kernel 6.18 LTS.
 
-The installed system is EndeavourOS (Arch-based). On Nov 3 I did a manual Arch-style install from the Arch ISO, with systemd-boot. That install was wiped. `pacman.log` starts 2026-11-04, so EndeavourOS was installed fresh that day. The note is in [security-lab](https://github.com/mrgravityrune/security-lab/blob/main/host/01-coyote-endeavouros.md).
+The installed system is EndeavourOS (Arch-based). On Nov 3 I did a manual Arch-style install from the Arch ISO, with systemd-boot. That install was wiped. `pacman.log` starts 2026-11-04, so EndeavourOS was installed fresh that day. More of the install is in [security-lab](https://github.com/mrgravityrune/security-lab/blob/main/host/01-coyote-endeavouros.md).
 
-The supervisor-password removal is [in this repo](../thinkpad-bios-unlock/README.md). The rest of the laptop notes are in [security-lab](https://github.com/mrgravityrune/security-lab/blob/main/README.md).
+The supervisor-password removal is [in this repo](../thinkpad-bios-unlock/README.md). The rest of the laptop is in [security-lab](https://github.com/mrgravityrune/security-lab/blob/main/README.md).
 
-`sshd`, `tailscaled`, and `libvirtd` were active on Dec 7. **Status: Built.** The Kali VM is defined as `KALI` and was shut off. libvirt's `default` NAT network was active and set to autostart.
+`sshd`, `tailscaled`, and `libvirtd` were active on Dec 7. `KALI` booted that evening at 7:01 PM Pacific with 3 vCPU, 4 GiB RAM, and a virtio NIC on libvirt's default NAT network. Autostart is off. The Ralink RT2870 USB Wi-Fi adapter is on the host as `wlan1`. Passing it into the VM is my next step. Details: [security-lab](https://github.com/mrgravityrune/security-lab/blob/main/host/03-kvm-kali-vm.md).
 
 ## Managed switch
 

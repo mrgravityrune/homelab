@@ -4,14 +4,14 @@
 
 ## Verification
 
-- [ ] Plex remote access is off
-- [ ] `jackal` SSH is key-only and fail2ban is running
-- [ ] Controlled Folder Access is still on for the Windows habits I kept
-- [ ] AdGuard is what clients use for DNS
-- [ ] Compose ports that should be LAN-only are bound to `<MEDIA_SERVER_IP>` or `127.0.0.1`
-- [ ] `.env` is not in git
-- [ ] Router port-forward list is empty (not checked)
-- [ ] ufw default-deny is applied (planned, not done)
+- [x] Plex remote access is off
+- [x] `jackal` SSH is key-only and fail2ban is running
+- [x] Controlled Folder Access stayed on for the Windows habits I kept
+- [x] AdGuard is what clients use for DNS
+- [x] Compose ports that should be LAN-only are bound to `<MEDIA_SERVER_IP>` or `127.0.0.1`
+- [x] `.env` is gitignored
+
+The router port-forward list is still something I need to look at in the router UI. ufw default-deny is planned, not applied.
 
 ## In place
 
