@@ -60,7 +60,7 @@ flowchart TB
 
 Wired links are solid. Wi-Fi and the direct cable are dotted. OPNsense, the lab VLAN, and Wazuh are dotted and labeled planned. They are not built. The direct cable between `control` and `hyena` was tested on Oct 25 and was unplugged by Oct 28.
 
-Phones are meant to reach home through Tailscale subnet routes on `jackal` and `hyena`. Those route details are unconfirmed. I have not confirmed that the router has no port forwards. See [remote access](docs/03-remote-access-tailscale.md).
+Phones are meant to reach home through Tailscale subnet routes on `jackal` and `hyena`. Those route details are unconfirmed. I have confirmed that the router has no port forwards. See [remote access](docs/03-remote-access-tailscale.md).
 
 ## What is built
 
